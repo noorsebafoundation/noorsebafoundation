@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>নূরসেবা ফাউন্ডেশন | Noorseba Foundation</title>
+<meta name="description" content="নূরসেবা ফাউন্ডেশন - সমাজকল্যাণমূলক সংগঠন। মানবতার সেবায়, অসহায়ের পাশে। / Noorseba Foundation - A Social Welfare Organization.">
+<meta name="theme-color" content="#0b3d2b">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta property="og:title" content="নূরসেবা ফাউন্ডেশন | Noorseba Foundation">
+<meta property="og:image" content="https://www.noorsebafoundation.org/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0a8a4c;--g2:#086c3b;--gd:#0b3d2b;--gd2:#072a1d;--gold:#e8b45c;--gold2:#f3cf8c;--gold3:#c8963e;--bg:#f7f6f1;--ink:#14231c;--mut:#5d6b64;--line:#e5e3d8;--card:#fff;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{font-family:'Inter','Hind Siliguri',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.bn{font-family:'Hind Siliguri','Inter',system-ui,sans-serif}
+h1,h2,h3{font-family:'Playfair Display','Noto Serif Bengali',serif;color:var(--gd);line-height:1.3}
+body.bn h1,body.bn h2,body.bn h3{font-family:'Noto Serif Bengali','Playfair Display',serif;line-height:1.5}
+a{color:inherit}img{max-width:100%}
+.wrap{max-width:1180px;margin:auto;padding:0 18px}
+section{padding:76px 0}
+.tag{display:inline-block;padding:5px 16px;border-radius:30px;background:#dff3e8;color:var(--g2);font-weight:700;font-size:13px;margin-bottom:12px}
+.dk .tag{background:rgba(255,255,255,.12);color:var(--gold2)}
+.sh{font-size:clamp(25px,4.6vw,38px);margin-bottom:10px}
+.sp{color:var(--mut);max-width:660px}
+.ct{text-align:center}.ct .sp{margin:auto}
+.dk{background:linear-gradient(160deg,var(--gd2),var(--gd));color:#fff;position:relative}
+.dk .sh{color:#fff}.dk .sp{color:#b9d3c6}
+
+/* progress + ticker */
+#pg{position:fixed;left:0;top:0;height:4px;width:0;background:linear-gradient(90deg,var(--gold),var(--g));z-index:200}
+.tk{background:var(--gd2);color:var(--gold2);font-size:13.5px;overflow:hidden;white-space:nowrap;padding:7px 0;position:relative}
+.tk div{display:inline-block;padding-left:100%;animation:mq 38s linear infinite}
+.tk:hover div{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-100%)}}
+.tk b{color:#fff;margin:0 28px 0 0}.tk span{margin-right:60px}
+
+/* header */
+header{position:sticky;top:10px;z-index:100;padding:0 12px;margin-top:10px}
+.hd{max-width:1180px;margin:auto;display:flex;align-items:center;gap:8px;height:66px;padding:0 14px;background:rgba(255,255,255,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.7);border-radius:20px;box-shadow:0 10px 34px rgba(11,61,43,.16)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:1;min-width:0}
+.mk{width:50px;height:50px;border-radius:50%;background:none;color:var(--gold2);display:grid;place-items:center;font-weight:800;font-size:21px;flex:none;overflow:hidden;font-family:'Noto Serif Bengali',serif}
+.mk img{width:100%;height:100%;object-fit:contain;background:none}
+.lt b{display:block;font-size:16.5px;color:var(--gd);line-height:1.2}
+.lt small{display:block;font-size:10px;letter-spacing:.22em;color:var(--gold3);font-weight:700}
+nav.dsk{display:none}
+.lang{display:flex;background:#e9f1ec;border-radius:12px;padding:3px}
+.lang button{border:0;background:none;padding:5px 11px;border-radius:9px;font-weight:700;font-size:12.5px;cursor:pointer;color:var(--mut);font-family:inherit}
+.lang button.on{background:#fff;color:var(--gd);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 26px;border-radius:14px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px;font-family:inherit;transition:.25s;white-space:nowrap}
+.bg{background:var(--g);color:#fff;box-shadow:0 8px 22px rgba(10,138,76,.32)}.bg:hover{background:var(--g2);transform:translateY(-2px)}
+.bgold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#2a1d05;box-shadow:0 8px 22px rgba(232,180,92,.38)}.bgold:hover{transform:translateY(-2px)}
+.bo{background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.55);color:#fff}.bo:hover{background:rgba(255,255,255,.18)}
+.bl{background:#fff;border:1.5px solid var(--g);color:var(--g2)}.bl:hover{background:var(--g);color:#fff}
+.hd .btn{padding:9px 18px;font-size:14px}
+#bur{background:none;border:0;width:40px;height:40px;cursor:pointer;display:grid;place-content:center;gap:5px}
+#bur i{display:block;width:23px;height:2.5px;background:var(--gd);border-radius:2px}
+#dr{position:fixed;inset:0;z-index:150;background:rgba(7,42,29,.6);opacity:0;pointer-events:none;transition:.3s}
+#dr.open{opacity:1;pointer-events:auto}
+#dr aside{position:absolute;right:0;top:0;bottom:0;width:80%;max-width:330px;background:#fff;padding:22px 20px;transform:translateX(100%);transition:.35s;display:flex;flex-direction:column;overflow:auto}
+#dr.open aside{transform:none}
+#dr a{padding:13px 8px;text-decoration:none;font-weight:600;border-bottom:1px solid var(--line);color:var(--gd)}
+#dr .x{align-self:flex-end;background:none;border:0;font-size:32px;cursor:pointer;color:var(--gd)}
+
+/* hero */
+.hero{margin-top:-86px;padding:150px 0 170px;color:#fff;position:relative;overflow:hidden;background:
+ linear-gradient(180deg,rgba(7,42,29,.55),rgba(7,42,29,.88)),url(images/hero.jpg) center/cover,
+ radial-gradient(900px 500px at 80% 0%,rgba(232,180,92,.28),transparent 60%),linear-gradient(150deg,var(--gd2),var(--gd) 55%,var(--g2))}
+.hero:before{content:"";position:absolute;inset:0;opacity:.9;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M40 4l36 36-36 36L4 40z M40 20l20 20-20 20-20-20z' fill='none' stroke='%23f3cf8c' stroke-opacity='.08'/%3E%3C/svg%3E")}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:150px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 150' preserveAspectRatio='none'%3E%3Cpath fill='%23ffffff' fill-opacity='.05' d='M0 150V90h60V60c0-20 20-30 20-50 0 20 20 30 20 50v30h80V70h40V40l20-20 20 20v30h40v80zM600 150V80c0-30 40-30 40-60 0 30 40 30 40 60v70zM900 150V95h50V70l25-25 25 25v25h70v55z'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;pointer-events:none}
+.hero .wrap{position:relative;z-index:2}
+.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(243,207,140,.4);color:var(--gold2);padding:6px 16px;border-radius:30px;font-size:13px;font-weight:600;margin-bottom:18px;backdrop-filter:blur(6px)}
+.hero h1{color:#fff;font-size:clamp(34px,7.6vw,66px);max-width:780px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{margin-top:16px;max-width:600px;font-size:clamp(15.5px,2.5vw,18.5px);color:#d3e6dc}
+.slg{margin-top:12px;color:var(--gold2);font-weight:600;font-style:italic}
+.cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+
+/* donate overlay card */
+.dcard{position:relative;z-index:5;margin:-110px auto 0;max-width:1000px;background:linear-gradient(135deg,var(--gold),var(--gold2));border-radius:26px;padding:26px 26px 20px;box-shadow:0 30px 60px rgba(7,42,29,.28)}
+.dcard h2{text-align:center;font-size:clamp(20px,3.6vw,26px);color:#2a1d05;margin-bottom:12px}
+.tabs{display:flex;justify-content:center;gap:6px;margin-bottom:14px}
+.tabs button{border:0;background:rgba(255,255,255,.4);padding:7px 20px;border-radius:30px;font-weight:700;cursor:pointer;font-family:inherit;color:#4a350c}
+.tabs button.on{background:var(--gd);color:#fff}
+.dg{display:grid;gap:12px}
+.dcard label{display:block;font-size:13.5px;font-weight:700;color:#3a2a08;margin-bottom:3px}
+input,select,textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:13px;font-size:16px;font-family:inherit;background:#fff;outline:0;color:var(--ink)}
+input:focus,select:focus{border-color:var(--g)}
+.chp{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.chp button{border:1.5px solid rgba(58,42,8,.25);background:rgba(255,255,255,.55);border-radius:30px;padding:5px 15px;font-weight:700;cursor:pointer;font-family:inherit;color:#3a2a08;font-size:14px}
+.chp button:hover{background:#fff}
+.dnote{text-align:center;font-size:13.5px;color:#3a2a08;margin-top:12px}.dnote a{color:var(--g2);font-weight:700}
+.dcard .btn{width:100%;align-self:end}
+
+/* pillars */
+.pil{display:grid;gap:26px;margin-top:38px}
+.pl{display:flex;gap:18px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:.3s}
+.pl:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(11,61,43,.12)}
+.ico{width:60px;height:60px;border-radius:18px;background:linear-gradient(135deg,var(--g),var(--gd));display:grid;place-items:center;flex:none}
+.ico svg{width:30px;height:30px;stroke:var(--gold2);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.pl h3{font-size:20px;margin-bottom:4px}.pl p{color:var(--mut);font-size:15px}
+
+/* stats */
+.stg{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:760px){.stg{grid-template-columns:repeat(4,1fr)}}
+.st{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:24px 10px;text-align:center}
+.st b{display:block;font-family:'Playfair Display',serif;font-size:clamp(30px,6vw,46px);color:var(--gold2);line-height:1.2}
+.st span{font-size:14px;color:#c4dccf}
+
+/* cards */
+.grid{display:grid;gap:18px;margin-top:36px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:.3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(11,61,43,.12)}
+.mv{border-left:5px solid var(--gold)}.mv h3{font-size:21px;margin-bottom:6px}.mv p{color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.chip{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:9px 18px;border-radius:40px;font-weight:600;color:var(--gd);font-size:15px}
+.chip:before{content:"✓";width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font-size:12px}
+
+/* carousel */
+.car{position:relative;margin-top:34px}
+.trk{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 14px}
+.trk::-webkit-scrollbar{display:none}
+.slide{flex:0 0 84%;scroll-snap-align:start}
+.arw{position:absolute;top:36%;width:42px;height:42px;border-radius:50%;border:0;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.2);cursor:pointer;font-size:20px;color:var(--gd);z-index:3;display:none}
+.arw.l{left:-14px}.arw.r{right:-14px}
+.pc{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;height:100%;display:flex;flex-direction:column}
+.ph{aspect-ratio:16/10;background:linear-gradient(135deg,var(--gd),var(--g));display:grid;place-items:center;position:relative;overflow:hidden}
+.ph svg{width:44px;height:44px;stroke:rgba(255,255,255,.5);fill:none;stroke-width:1.5}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.6s}
+.pc:hover .ph img{transform:scale(1.07)}
+.ph .dt{position:absolute;left:12px;top:12px;background:rgba(7,42,29,.82);color:#fff;font-size:12px;padding:4px 12px;border-radius:20px;z-index:2}
+.pb{padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pb .k{color:var(--gold3);font-size:13px;font-weight:700}
+.pb h3{font-size:18px}.pb p{color:var(--mut);font-size:14.5px;flex:1}
+.mt{display:flex;flex-wrap:wrap;gap:7px;font-size:13px;color:var(--mut);margin-top:6px}
+.mt span{background:#f1f4ef;padding:3px 12px;border-radius:20px}.mt b{color:var(--g2)}
+.prog{height:8px;border-radius:8px;background:#e4ebe6;overflow:hidden;margin-top:8px}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--g),var(--gold));border-radius:8px}
+.pc .btn{margin-top:10px;padding:10px;font-size:14px}
+
+/* works */
+.wk{cursor:pointer}
+
+/* funds */
+.fund .ph{aspect-ratio:16/9}
+
+/* transparency */
+
+/* updates + plans */
+.two{display:grid;gap:34px;margin-top:34px}
+.up{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.up:last-child{border:0}
+.up time{flex:none;width:60px;text-align:center;background:var(--gd);border-radius:14px;padding:7px 0;font-size:12px;color:var(--gold2);line-height:1.3}
+.up time b{display:block;font-size:22px;color:#fff;font-family:'Playfair Display',serif}
+.up h3{font-size:17px}.up p{color:var(--mut);font-size:14.5px}
+.tl{position:relative;padding-left:30px}
+.tl:before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),var(--g))}
+.ti{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-bottom:14px}
+.ti:before{content:"";position:absolute;left:-29px;top:22px;width:16px;height:16px;border-radius:50%;background:var(--gold);border:4px solid var(--bg)}
+.ti .mo{font-weight:700;color:var(--gold3);font-size:13px}.ti h3{font-size:17px}.ti p{color:var(--mut);font-size:14.5px}
+.sts{display:inline-block;margin-top:6px;font-size:12px;font-weight:700;padding:3px 12px;border-radius:20px;background:#dff3e8;color:var(--g2)}
+
+/* video */
+.vid{position:relative;max-width:860px;margin:34px auto 0;border-radius:26px;overflow:hidden;aspect-ratio:16/9;background:linear-gradient(135deg,var(--gd2),var(--g2));display:grid;place-items:center;box-shadow:0 26px 60px rgba(7,42,29,.3);cursor:pointer;text-decoration:none;color:#fff}
+.vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.7}
+.vid .pl2{width:84px;height:84px;border-radius:50%;background:var(--gold);display:grid;place-items:center;position:relative;z-index:2;box-shadow:0 0 0 14px rgba(232,180,92,.28);animation:pu 2s infinite}
+.vid .pl2:after{content:"";border-left:26px solid #2a1d05;border-top:16px solid transparent;border-bottom:16px solid transparent;margin-left:7px}
+.vid p{position:absolute;bottom:16px;left:0;right:0;text-align:center;z-index:2;font-weight:600;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+@keyframes pu{50%{box-shadow:0 0 0 24px rgba(232,180,92,0)}}
+
+/* join */
+.jg{display:grid;gap:16px;margin-top:34px}
+.jt{border:2px dashed;border-radius:26px;padding:10px}
+.jt a{display:flex;flex-direction:column;align-items:center;gap:8px;padding:28px 14px;border-radius:20px;color:#fff;text-decoration:none;font-weight:700;font-size:18px;text-align:center;transition:.3s;height:100%}
+.jt a:hover{transform:scale(1.03)}
+.jt svg{width:44px;height:44px;stroke:#fff;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.jt small{font-weight:500;font-size:13.5px;opacity:.9}
+
+/* faq */
+.fq{max-width:800px;margin:32px auto 0}
+.fq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 20px;margin-bottom:10px}
+.fq summary{padding:16px 0;font-weight:700;cursor:pointer;color:var(--gd);list-style:none;display:flex;justify-content:space-between;gap:10px}
+.fq summary::after{content:"+";font-size:22px;color:var(--gold3);line-height:1}
+.fq details[open] summary::after{content:"−"}
+.fq p{padding:0 0 16px;color:var(--mut);font-size:15px}
+
+/* newsletter */
+.nl{background:linear-gradient(135deg,var(--g),var(--g2));border-radius:28px;padding:44px 22px;text-align:center;color:#fff;position:relative;overflow:hidden}
+.nl:before,.nl:after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;border:34px solid rgba(255,255,255,.07)}
+.nl:before{left:-90px;bottom:-110px}.nl:after{right:-80px;top:-100px}
+.nl h2{color:#fff;font-size:clamp(22px,4vw,32px);position:relative}
+.nlf{display:flex;gap:8px;max-width:520px;margin:20px auto 0;background:#fff;border-radius:16px;padding:6px;position:relative}
+.nlf input{border:0;flex:1;min-width:0}.nlf .btn{padding:10px 20px}
+
+/* contact */
+.cg{display:grid;gap:14px;margin-top:30px}
+.cg a{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;text-decoration:none;transition:.3s}
+.cg a:hover{border-color:var(--g)}
+.cg .ico{width:46px;height:46px;border-radius:14px}.cg .ico svg{width:23px;height:23px}
+.cg small{color:var(--mut);display:block;font-size:12.5px}.cg b{word-break:break-all;color:var(--gd)}
+
+/* footer */
+footer{background:var(--gd2);color:#a9c4b6;padding:60px 0 24px;position:relative;overflow:hidden;margin-top:-1px}
+footer:before{content:"";position:absolute;inset:auto 0 0 0;height:240px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 240' preserveAspectRatio='none'%3E%3Cpath fill='%23ffffff' fill-opacity='.04' d='M0 240V150h80V90c0-30 30-40 30-70 0 30 30 40 30 70v60h120v-50h50V80l25-25 25 25v60h50v100zM520 240V140c0-50 60-50 60-100 0 50 60 50 60 100v100zM900 240V130h60V90l30-30 30 30v40h70v110z'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;pointer-events:none}
+.fg{display:grid;gap:30px;position:relative}
+footer h4{color:#fff;font-size:17px;margin-bottom:12px}
+footer .fl a{display:block;color:#a9c4b6;text-decoration:none;padding:4px 0;font-size:15px}footer .fl a:hover{color:var(--gold2)}
+.soc{display:flex;gap:10px;margin-top:16px}
+.soc a{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;text-decoration:none;color:#fff;font-weight:700;font-size:14px;transition:.3s}
+.soc a:hover{background:var(--gold);color:#2a1d05}
+.cr{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:18px;text-align:center;font-size:13.5px;position:relative}
+
+/* floating */
+.fab{position:fixed;right:16px;bottom:18px;z-index:90;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.fab a,.fab button{width:54px;height:54px;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.3);text-decoration:none}
+.fab a{background:#25d366}.fab a svg{width:28px;height:28px;fill:#fff}
+.fab button{background:var(--gd);color:var(--gold2);font-size:20px;opacity:0;pointer-events:none;transition:.3s;width:46px;height:46px}
+.fab button.s{opacity:1;pointer-events:auto}
+
+/* modal */
+.md{position:fixed;inset:0;background:rgba(5,25,17,.78);z-index:180;display:none;align-items:flex-end;justify-content:center;padding:0;backdrop-filter:blur(4px)}
+.md.open{display:flex}
+.mb{background:#fff;width:100%;max-width:560px;max-height:94vh;overflow:auto;border-radius:26px 26px 0 0;animation:up .35s}
+@keyframes up{from{transform:translateY(60px);opacity:0}}
+.mh{display:flex;align-items:center;gap:10px;padding:16px 20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:2}
+.mh h3{flex:1;font-size:18px}.mh button{background:none;border:0;font-size:30px;cursor:pointer;color:var(--gd);line-height:1}
+.mc{padding:20px}
+.mc label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px;color:var(--gd)}
+.quote{background:#f1f6f3;border-radius:16px;padding:16px;text-align:center;font-weight:600;color:var(--gd);line-height:1.8}
+.pm{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 16px;border:1px dashed #cfd8d2;border-radius:15px;margin-bottom:9px;background:#f8faf8}
+.pm small{display:block;color:var(--mut);font-size:12px}.pm b{font-size:17px;color:var(--gd);word-break:break-all}
+.cp{background:var(--g);color:#fff;border:0;border-radius:30px;padding:7px 16px;font-weight:600;cursor:pointer;font-size:13px;font-family:inherit}
+.am{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.am button{flex:1 1 17%;min-width:64px;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 4px;font-weight:700;cursor:pointer;font-family:inherit;color:var(--gd)}
+.am button.on{background:var(--g);border-color:var(--g);color:#fff}
+.calc{background:#e3f2e9;border-radius:14px;padding:12px 16px;color:var(--gd);font-weight:600;margin-bottom:14px}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+.lbi .ph{aspect-ratio:4/3}
+#toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,30px);background:var(--gd2);color:#fff;padding:11px 22px;border-radius:30px;font-size:14px;opacity:0;transition:.3s;z-index:300;pointer-events:none}
+#toast.s{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(28px);transition:.75s}.rv.in{opacity:1;transform:none}
+
+
+/* logo hero + rules + extras */
+.hlogo{width:104px;height:auto;display:block;margin-bottom:16px;filter:drop-shadow(0 10px 26px rgba(0,0,0,.4))}
+.rules{background:#f1f6f3;border-radius:14px;padding:12px 16px;margin:10px 0;font-size:14px;color:var(--gd)}.rules ul{padding-left:20px;margin-top:4px}.rules li{margin:3px 0}
+.pm small{display:block}
+@media(min-width:900px){
+ .hlogo{position:absolute;right:18px;top:50%;width:clamp(250px,28vw,360px);margin:0;transform:translateY(-55%);animation:fl 6s ease-in-out infinite}
+ .hero .wrap>*:not(.hlogo){max-width:600px}
+}
+@keyframes fl{50%{transform:translateY(-60%)}}
+
+/* works gallery + cards */
+.cnt{position:absolute;right:12px;bottom:12px;background:rgba(7,42,29,.82);color:#fff;font-size:12px;padding:3px 12px;border-radius:20px;z-index:2}
+.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ph img{object-position:center 30%}
+.gal{position:relative;background:#0a1712;display:grid;place-items:center;min-height:200px}
+.gal img{width:100%;max-height:58vh;object-fit:contain;display:block}
+.gn{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.9);font-size:24px;cursor:pointer;color:var(--gd);line-height:1}
+.gn.l{left:10px}.gn.r{right:10px}
+.gth{display:flex;gap:6px;overflow-x:auto;padding:10px 14px;scrollbar-width:thin}
+.gth img{width:68px;height:50px;object-fit:cover;border-radius:8px;opacity:.55;cursor:pointer;flex:none;border:2px solid transparent}
+.gth img.on{opacity:1;border-color:var(--g)}
+.st .b,.st b{word-break:keep-all}
+@media(min-width:760px){
+ .md{align-items:center;padding:18px}.mb{border-radius:26px}
+ .pil{grid-template-columns:repeat(3,1fr)}
+ .pl{flex-direction:column}
+
+ .grid.c2{grid-template-columns:repeat(2,1fr)}.grid.c3{grid-template-columns:repeat(3,1fr)}
+ .slide{flex-basis:calc(50% - 9px)}.arw{display:block}
+ .dg{grid-template-columns:1.2fr 1.2fr 1fr auto}
+ .two{grid-template-columns:1fr 1fr}
+ .jg{grid-template-columns:repeat(4,1fr)}
+ .cg{grid-template-columns:repeat(2,1fr)}
+ .fg{grid-template-columns:1.6fr 1fr 1fr 1fr}
+}
+@media(min-width:1040px){
+ .slide{flex-basis:calc(33.333% - 12px)}.hero{padding:170px 0 190px}
+ #bur,.sp1{display:none}nav.dsk{display:flex;gap:2px}
+ nav.dsk a{padding:8px 11px;text-decoration:none;font-weight:600;font-size:14px;color:var(--gd);border-radius:10px;white-space:nowrap}
+ nav.dsk a:hover{background:#e3f2e9}
+ .logo{flex:none}.hd{gap:10px}
+}
+@media(max-width:520px){.hd .btn{padding:8px 12px;font-size:13px}.lt small{display:none}.lt b{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body class="bn">
+<div id="pg"></div>
+
+<div class="tk"><div id="tick"></div></div>
+
+<header>
+ <div class="hd">
+  <a href="#home" class="logo"><span class="mk"><img src="logo.png" alt="" onerror="this.parentNode.style.background='var(--gd)';this.parentNode.textContent='ন'"></span><span class="lt"><b data-t="org"></b><small>NOORSEBA FOUNDATION</small></span></a>
+  <nav class="dsk" style="flex:1;justify-content:center">
+   <a href="#about" data-t="n_about"></a><a href="#programs" data-t="n_prog"></a><a href="#works" data-t="n_works"></a><a href="#funds" data-t="n_funds"></a><a href="#plans" data-t="n_plans"></a><a href="#contact" data-t="n_contact"></a>
+  </nav>
+  <span style="flex:1" class="sp1"></span>
+  <div class="lang"><button id="lbn" onclick="setLang('bn')">বাং</button><button id="len" onclick="setLang('en')">EN</button></div>
+  <button class="btn bg" onclick="openDon()" data-t="donate"></button>
+  <button id="bur" aria-label="menu" onclick="drw(1)"><i></i><i></i><i></i></button>
+ </div>
+</header>
+
+<div id="dr" onclick="if(event.target===this)drw(0)"><aside>
+ <button class="x" onclick="drw(0)">×</button>
+ <a href="#home" onclick="drw(0)" data-t="n_home"></a><a href="#about" onclick="drw(0)" data-t="n_about"></a><a href="#programs" onclick="drw(0)" data-t="n_prog"></a><a href="#works" onclick="drw(0)" data-t="n_works"></a><a href="#funds" onclick="drw(0)" data-t="n_funds"></a><a href="#updates" onclick="drw(0)" data-t="n_updates"></a><a href="#plans" onclick="drw(0)" data-t="n_plans"></a><a href="#join" onclick="drw(0)" data-t="n_join"></a><a href="#contact" onclick="drw(0)" data-t="n_contact"></a>
+</aside></div>
+
+<main>
+<section class="hero" id="home" style="padding-bottom:170px">
+ <div class="wrap">
+  <img class="hlogo" src="logo.png" alt="Noorseba Foundation">
+  <span class="badge">☪ <span data-t="h_tag"></span></span>
+  <h1 data-t="h_title" data-html></h1>
+  <p class="lead" data-t="h_lead"></p>
+  <p class="slg" data-t="slogan"></p>
+  <div class="cta"><a href="#about" class="btn bg" data-t="learn"></a><a href="#works" class="btn bo" data-t="see_works"></a></div>
+ </div>
+</section>
+
+<div class="wrap" style="padding:0 18px">
+ <div class="dcard rv">
+  <h2 data-t="dc_h"></h2>
+  <div class="tabs"><button id="tb1" class="on" onclick="setMode('once')" data-t="once"></button><button id="tb2" onclick="setMode('reg')" data-t="monthly"></button></div>
+  <div class="dg">
+   <div><label data-t="f_fund"></label><select id="hf"></select></div>
+   <div><label data-t="f_contact"></label><input id="hc" placeholder="" data-ph="f_contact_ph"></div>
+   <div><label data-t="f_amt"></label><input id="ha" type="number" min="1" inputmode="numeric" placeholder="৳"></div>
+   <button class="btn bg" onclick="fromHero()" data-t="donate"></button>
+  </div>
+  <div class="chp"><button onclick="hAmt(500)">৳500</button><button onclick="hAmt(1000)">৳1000</button><button onclick="hAmt(2000)">৳2000</button><button onclick="hAmt(5000)">৳5000</button></div>
+  <p class="dnote" data-t="dc_note"></p>
+ </div>
+</div>
+
+<section id="about">
+ <div class="wrap">
+  <div class="ct rv"><span class="tag" data-t="n_about"></span><h2 class="sh" data-t="pil_h"></h2><p class="sp" data-t="a_p"></p></div>
+  <div class="pil" id="pil"></div>
+  <div class="grid c2">
+   <div class="card mv rv"><h3 data-t="mis_h"></h3><p data-t="mis_p"></p></div>
+   <div class="card mv rv"><h3 data-t="vis_h"></h3><p data-t="vis_p"></p></div>
+  </div>
+  <div class="rv" style="margin-top:44px"><h3 style="font-size:22px" data-t="who_h"></h3><div class="chips" id="who"></div></div>
+ </div>
+</section>
+
+<section class="dk" id="impact" style="padding:56px 0">
+ <div class="wrap"><div class="stg rv" id="stg"></div></div>
+</section>
+
+<section id="programs">
+ <div class="wrap">
+  <div class="ct rv"><span class="tag" data-t="n_prog"></span><h2 class="sh" data-t="pr_h"></h2><p class="sp" data-t="pr_p"></p></div>
+  <div class="car rv"><button class="arw l" onclick="sc('trkp',-1)">‹</button><div class="trk" id="trkp"></div><button class="arw r" onclick="sc('trkp',1)">›</button></div>
+ </div>
+</section>
+
+<section id="works" style="background:#fff">
+ <div class="wrap">
+  <div class="ct rv"><span class="tag" data-t="n_works"></span><h2 class="sh" data-t="w_h"></h2><p class="sp" data-t="w_p"></p></div>
+  <div class="grid c3" id="wk"></div>
+ </div>
+</section>
+
+<section id="funds">
+ <div class="wrap">
+  <div class="ct rv"><span class="tag" data-t="n_funds"></span><h2 class="sh" data-t="fu_h"></h2><p class="sp" data-t="fu_p"></p></div>
+  <div class="car rv"><button class="arw l" onclick="sc('trkf',-1)">‹</button><div class="trk" id="trkf"></div><button class="arw r" onclick="sc('trkf',1)">›</button></div>
+ </div>
+</section>
+
+<section id="updates">
+ <div class="wrap">
+  <div class="two">
+   <div class="rv"><span class="tag" data-t="n_updates"></span><h2 class="sh" data-t="u_h"></h2><div id="up"></div></div>
+   <div class="rv" id="plans"><span class="tag" data-t="n_plans"></span><h2 class="sh" data-t="p_h"></h2><p class="sp" style="margin-bottom:18px" data-t="p_p"></p><div class="tl" id="pl"></div></div>
+  </div>
+ </div>
+</section>
+
+<section style="background:#fff">
+ <div class="wrap">
+  <div class="ct rv"><span class="tag" data-t="vd_tag"></span><h2 class="sh" data-t="vd_h"></h2></div>
+  <a class="vid rv" id="vid" href="https://www.youtube.com/" target="_blank" rel="noopener"><img src="images/video.jpg" alt="" onerror="this.remove()"><span class="pl2"></span><p data-t="vd_p"></p></a>
+ </div>
+</section>
+
+<section id="join">
+ <div class="wrap">
+  <div class="ct rv"><h2 class="sh" data-t="j_h"></h2><p class="sp" data-t="j_p"></p></div>
+  <div class="jg" id="jg"></div>
+ </div>
+</section>
+
+<section style="background:#fff;padding-top:60px">
+ <div class="wrap">
+  <div class="ct rv"><span class="tag" data-t="fq_tag"></span><h2 class="sh" data-t="fq_h"></h2></div>
+  <div class="fq rv" id="fq"></div>
+ </div>
+</section>
+
+<section style="padding:50px 0">
+ <div class="wrap"><div class="nl rv"><h2 data-t="nl_h"></h2><div class="nlf"><input id="ne" type="email" data-ph="nl_ph"><button class="btn bgold" onclick="sub()" data-t="nl_b"></button></div></div></div>
+</section>
+
+<section id="contact" style="padding-top:20px">
+ <div class="wrap">
+  <div class="ct rv"><span class="tag" data-t="n_contact"></span><h2 class="sh" data-t="c_h"></h2></div>
+  <div class="cg rv">
+   <a href="https://wa.me/8801707070797"><span class="ico"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-4.2-7.6L21 3l-1.2 4.1A9 9 0 0 1 21 12z"/><path d="M8.5 9.5c0 3 3 6 6 6l1.5-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z"/></svg></span><span><small>WhatsApp</small><b>+880 1707070797</b></span></a>
+   <a href="mailto:noorsebafoundation@gmail.com"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small><b>noorsebafoundation@gmail.com</b></span></a>
+   <a href="https://www.noorsebafoundation.org"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><span><small>Website</small><b>www.noorsebafoundation.org</b></span></a>
+   <a href="https://www.google.com/maps/search/?api=1&query=Puhori+Janata+Bazar+Nandail+Mymensingh" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small data-t="c_addr_l"></small><b style="word-break:normal" data-t="c_addr"></b></span></a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fg">
+   <div><div class="logo" style="color:#fff"><span class="mk" style="width:60px;height:60px"><img src="logo.png" alt="" onerror="this.remove()"></span><span class="lt"><b style="color:#fff" data-t="org"></b><small>NOORSEBA FOUNDATION</small></span></div><p style="margin-top:14px;max-width:380px;font-size:14.5px" data-t="f_about"></p><p style="margin-top:10px;max-width:380px;font-size:13.5px"><b style="color:var(--gold2)" data-t="c_addr_l"></b>: <span data-t="c_addr"></span></p>
+    <div class="soc"><a href="https://www.facebook.com/noorsebafoundation" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://youtube.com/@noorsebafoundation?si=XCgY3Plq13UAKudq" target="_blank" rel="noopener" aria-label="YouTube">▶</a><a href="https://wa.me/8801707070797" target="_blank" rel="noopener" aria-label="WhatsApp">W</a></div></div>
+   <div class="fl"><h4 data-t="f_menu"></h4><a href="#about" data-t="n_about"></a><a href="#programs" data-t="n_prog"></a><a href="#works" data-t="n_works"></a></div>
+   <div class="fl"><h4 data-t="n_join"></h4><a href="#join" data-t="j1"></a><a href="#join" data-t="j2"></a><a href="#join" data-t="j3"></a><a href="#join" data-t="j4"></a></div>
+   <div class="fl"><h4 data-t="f_other"></h4><a href="#contact" data-t="n_contact"></a><a href="#faq" data-t="fq_tag"></a><a href="#plans" data-t="n_plans"></a><a href="privacy.html" data-t="privacy"></a></div>
+  </div>
+  <div class="cr">© <span id="yr"></span> <span data-t="org"></span> · Noorseba Foundation — <span data-t="rights"></span> · <a href="privacy.html" style="color:var(--gold2)" data-t="privacy"></a></div>
+ </div>
+</footer>
+
+<div class="fab"><button id="top" aria-label="top" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button><a href="https://wa.me/8801707070797" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .200-3.300-.700-2.800-1.100-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.9 2.200c.1.200.1.400 0 .5l-.4.600-.4.500c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.200 1.300 2.500 1.500.3.100.5.100.7-.1l1-1.200c.2-.3.400-.2.600-.1l2 1c.3.100.5.200.5.400.1.200.1.800-.1 1.400z"/></svg></a></div>
+
+<!-- donate modal -->
+<div class="md" id="mdD" onclick="if(event.target===this)cl('mdD')"><div class="mb">
+ <div class="mh"><h3 data-t="m_don"></h3><button onclick="cl('mdD')">×</button></div>
+ <div class="mc">
+  <label data-t="f_fund"></label><select id="mf"></select>
+  <label data-t="f_amt"></label><input id="ma" type="number" min="1" inputmode="numeric" placeholder="৳">
+  <div class="am"><button onclick="mAmt(500)">৳500</button><button onclick="mAmt(1000)">৳1000</button><button onclick="mAmt(2000)">৳2000</button><button onclick="mAmt(5000)">৳5000</button></div>
+  <h3 style="font-size:17px;margin:14px 0 10px" data-t="d_how"></h3>
+  <div id="pays"></div>
+  <p class="note" data-t="d_note"></p>
+  <label data-t="f_name"></label><input id="mn" autocomplete="name">
+  <label data-t="f_contact"></label><input id="mc" data-ph="f_contact_ph">
+  <label data-t="f_method"></label><select id="mm"><option>bKash</option><option>Nagad</option><option>Rocket</option><option data-t="bank"></option></select>
+  <label data-t="f_trx"></label><input id="mt">
+  <button class="btn bg" style="width:100%;margin-top:16px" onclick="sendDon()" data-t="f_send"></button>
+  <p class="note" data-t="f_note"></p>
+ </div>
+</div></div>
+
+<!-- regular modal -->
+<div class="md" id="mdR" onclick="if(event.target===this)cl('mdR')"><div class="mb">
+ <div class="mh"><h3 data-t="r_t"></h3><button onclick="cl('mdR')">×</button></div>
+ <div class="mc">
+  <h3 style="font-size:20px;margin-bottom:12px" data-t="r_h"></h3>
+  <div class="quote" data-t="r_q"></div>
+  <h3 style="font-size:16px;margin:18px 0 6px" data-t="r_how"></h3>
+  <p style="color:var(--mut);font-size:14.5px" data-t="r_steps"></p>
+  <div class="am" id="ram"></div>
+  <div class="calc" id="rcalc"></div>
+  <label data-t="f_name"></label><input id="rn"><label data-t="f_contact"></label><input id="rc" data-ph="f_contact_ph">
+  <button class="btn bg" style="width:100%;margin-top:16px" id="rgo" onclick="sendReg()"></button>
+  <button class="btn bl" style="width:100%;margin-top:8px" onclick="cl('mdR')" data-t="r_no"></button>
+  <p class="note" data-t="r_free"></p>
+ </div>
+</div></div>
+
+<!-- application modal -->
+<div class="md" id="mdA" onclick="if(event.target===this)cl('mdA')"><div class="mb">
+ <div class="mh"><h3 id="aT"></h3><button onclick="cl('mdA')">×</button></div>
+ <div class="mc">
+  <p class="note" id="aP" style="margin:0 0 6px"></p>
+  <div id="aRules"></div>
+  <label data-t="f_nm"></label><input id="anm" autocomplete="name">
+  <label data-t="f_father"></label><input id="afa">
+  <label data-t="f_mobile"></label><input id="amo" type="tel" inputmode="tel" autocomplete="tel">
+  <label data-t="f_email"></label><input id="aem" type="email" autocomplete="email">
+  <label data-t="f_addr"></label><input id="aad" autocomplete="street-address">
+  <div id="aX"></div>
+  <button class="btn bg" style="width:100%;margin-top:16px" onclick="sendApp()" data-t="a_send"></button>
+  <p class="note" data-t="a_note"></p>
+ </div>
+</div></div>
+
+<!-- lightbox -->
+<div class="md" id="mdL" onclick="if(event.target===this)cl('mdL')"><div class="mb lbi" id="lbc" style="padding:0"></div></div>
+<div id="toast"></div>
+
+<script>
+/* ===== এখানে নিজের তথ্য বসান / EDIT YOUR DATA HERE ===== */
+var PAY=[
+ {l:{bn:'বিকাশ / নগদ / রকেট (পেমেন্ট)',en:'bKash / Nagad / Rocket (Payment)'},v:'+880 1727-997238',cp:'+8801727997238'},
+ {l:{bn:'ব্যাংক',en:'Bank'},v:'Dutch-Bangla Bank PLC'},
+ {l:{bn:'অ্যাকাউন্ট নম্বর',en:'Account Number'},v:'1381570497960',cp:'1381570497960'},
+ {l:{bn:'শাখা',en:'Branch'},v:'Gazipur Chowrasta Branch'},
+ {l:{bn:'শাখা কোড',en:'Branch Code'},v:'138'},
+ {l:{bn:'SWIFT কোড',en:'SWIFT Code'},v:'DBBLBDDH',cp:'DBBLBDDH'},
+ {l:{bn:'শাখার ঠিকানা',en:'Branch Address'},v:'Riaz Tower, Gazipur Chowrasta, Gazipur'}
+];
+var WA='8801707070797';
+var VIDEO_URL='https://youtube.com/@noorsebafoundation?si=XCgY3Plq13UAKudq';        // ভিডিওর লিংক (ইউটিউব) এখানে বসালে ভিডিও সেকশন চালু হবে
+var STATS=[{n:51,k:'s1'},{n:3,k:'s4'},{n:4,k:'s2'},{n:2,k:'s3'}];   /* সেবাগ্রহীতা মোট, সম্পন্ন কার্যক্রম, আসন্ন কার্যক্রম */
+
+var T={bn:{
+ org:'নূরসেবা ফাউন্ডেশন',n_home:'হোম',n_about:'আমাদের সম্পর্কে',n_prog:'কার্যক্রম',n_works:'সম্পন্ন কাজ',n_funds:'তহবিল',n_updates:'আপডেট',n_plans:'পরিকল্পনা',n_join:'যুক্ত হোন',n_contact:'যোগাযোগ',
+ donate:'দান করুন',learn:'আরও জানুন',see_works:'আমাদের কাজ',h_tag:'সমাজকল্যাণমূলক সংগঠন',
+ h_title:'মানবতার সেবায়,<br><em>অসহায়ের পাশে</em>',
+ h_lead:'নূরসেবা ফাউন্ডেশন একটি অরাজনৈতিক ও অলাভজনক সমাজকল্যাণমূলক সংগঠন। আপনাদের সহযোগিতায় আমরা অসহায়, অসুস্থ ও শিক্ষাবঞ্চিত মানুষের পাশে দাঁড়াই এবং প্রতিটি কার্যক্রমের তথ্য স্বচ্ছভাবে প্রকাশ করি।',
+ slogan:'“সেবায় নূর, মানবতায় অঙ্গীকার”',
+ dc_h:'আপনার অনুদান প্রদান করুন',once:'এককালীন',monthly:'নিয়মিত দান',f_fund:'তহবিল',f_contact:'মোবাইল / ইমেইল',f_contact_ph:'মোবাইল নম্বর / ইমেইল লিখুন',f_amt:'পরিমাণ (টাকা)',
+ dc_note:'আপনার তথ্য নিরাপদ — সম্মতি ছাড়া আমরা দাতার নাম প্রকাশ করি না।',
+ pil_h:'মানবতার কল্যাণে, সেবার অঙ্গীকারে',a_p:'দেশ ও প্রবাসের সদস্যদের হাদিয়া এবং শুভানুধ্যায়ীদের অনুদানে নূরসেবা ফাউন্ডেশনের কার্যক্রম পরিচালিত হয়। প্রতিটি কার্যক্রমের তারিখ, স্থান, সেবাগ্রহীতার সংখ্যা ও ছবি আমরা প্রকাশ করে থাকি।',
+ mis_h:'আমাদের লক্ষ্য ও উদ্দেশ্য',mis_p:'অসহায় ও দরিদ্র মানুষের পাশে দাঁড়ানো, দ্বীনি শিক্ষা ও ধর্মীয় প্রতিষ্ঠানের উন্নয়নে সহযোগিতা, অসুস্থদের চিকিৎসা সহায়তা এবং শিক্ষাবঞ্চিত শিশুদের শিক্ষা কার্যক্রমের মাধ্যমে সমাজের প্রকৃত প্রয়োজনে সেবা পৌঁছে দেওয়া।',
+ vis_h:'আমাদের স্বপ্ন',vis_p:'এমন একটি কল্যাণমুখী সমাজ গঠন, যেখানে কোনো মানুষ খাদ্য, বস্ত্র, চিকিৎসা, শিক্ষা বা আশ্রয়ের অভাবে কষ্ট পাবে না; প্রতিটি মানুষের জন্য থাকবে সহমর্মিতা, সহায়তা ও নিরাপত্তা।',
+ who_h:'যাঁরা আমাদের সেবা পাবেন',
+ s1:'জন সেবাগ্রহীতা',s4:'টি প্রতিষ্ঠান সেবা পেয়েছে',s2:'টি কার্যক্রম সম্পন্ন',s3:'টি কার্যক্রম আসন্ন',
+ pr_h:'চলমান কার্যক্রমসমূহ',pr_p:'নির্ধারিত সময়সূচি অনুযায়ী পরিকল্পিত কার্যক্রমসমূহ। চিহ্নিত কার্যক্রমে অনুদানের মাধ্যমে আপনিও অংশীদার হতে পারেন।',
+ w_h:'সম্পন্ন কার্যক্রম — ছবিসহ',w_p:'সম্পন্ন প্রতিটি কার্যক্রমের তারিখ, স্থান, সেবাগ্রহীতার সংখ্যা ও ছবি এখানে প্রকাশ করা হয়। বড় করে দেখতে ছবিতে ক্লিক করুন।',people:'জন সেবাগ্রহীতা',
+ fu_h:'অনুদান তহবিলসমূহ',fu_p:'আপনার পছন্দের খাতে অনুদান প্রদান করে মানবসেবায় অংশীদার হোন। নির্দিষ্ট উদ্দেশ্যে প্রদত্ত অনুদান কেবল সেই তহবিলেই ব্যয় হয়; জাকাতের অর্থ সম্পূর্ণ আলাদা রাখা হয়।',
+ u_h:'সর্বশেষ আপডেট',p_h:'আগামী কর্মপরিকল্পনা',p_p:'আগামী মাসগুলোর নির্ধারিত কার্যক্রমের তারিখ ও বিবরণ সবার জন্য উন্মুক্ত।',
+ vd_tag:'ভিডিও',vd_h:'আমাদের কার্যক্রম সম্পর্কে ভিডিও',vd_p:'ভিডিওটি দেখুন',
+ j_h:'আমাদের সাথে যুক্ত হোন',j_p:'নিম্নোক্ত যেকোনো উপায়ে নূরসেবা ফাউন্ডেশনের মানবকল্যাণমূলক কার্যক্রমে অংশগ্রহণ করতে পারেন।',
+ j1:'নিয়মিত দাতা',j1s:'প্রতিদিন / প্রতিমাসে',j2:'আজীবন ও দাতা সদস্য',j2s:'একবারে বড় অনুদান',j3:'স্বেচ্ছাসেবক',j3s:'সময় দিয়ে সেবা',j4:'প্রবাসী সহযোগী',j4s:'বিদেশ থেকে সহযোগিতা',
+ fq_tag:'প্রশ্নোত্তর',fq_h:'সচরাচর জিজ্ঞাসা',
+ nl_h:'নিয়মিত আপডেট পেতে সাবস্ক্রাইব করুন',nl_ph:'ইমেইল লিখুন',nl_b:'সাবস্ক্রাইব',
+ c_h:'আমাদের সাথে যোগাযোগ',f_about:'নূরসেবা ফাউন্ডেশন — মানবতার সেবায়, অসহায়ের পাশে। দেশ ও প্রবাসের সদস্য এবং শুভানুধ্যায়ীদের সহযোগিতায় পরিচালিত একটি সমাজকল্যাণমূলক সংগঠন।',f_menu:'মেনু',f_other:'অন্যান্য',rights:'সর্বস্বত্ব সংরক্ষিত',
+ f_nm:'নাম',f_father:'পিতার নাম',f_mobile:'মোবাইল নম্বর',f_email:'ইমেইল',f_addr:'ঠিকানা',a_send:'আবেদন পাঠান (WhatsApp)',a_note:'বোতামে ক্লিক করলে আপনার তথ্যসহ বার্তা WhatsApp-এ খুলবে; আপনি পাঠালে তবেই তা আমাদের কাছে পৌঁছাবে। কমিটি যাচাই করে যোগাযোগ করবে।',need_req:'নাম ও মোবাইল নম্বর দিন',privacy:'গোপনীয়তা নীতি',c_addr_l:'প্রধান কার্যালয়',c_addr:'পুরহরি জনতা বাজার, নান্দাইল, ময়মনসিংহ, বাংলাদেশ',rules_h:'শর্তাবলি:',
+ m_don:'দান করুন',d_how:'যেভাবে দান করবেন',d_note:'অনুগ্রহ করে উপরের নম্বর বা অ্যাকাউন্টে অর্থ প্রেরণ করে নিচের তথ্যগুলো পূরণ করুন। প্রবাস থেকে প্রেরণের ক্ষেত্রে WhatsApp-এ যোগাযোগ করুন।',copy:'কপি',copied:'কপি হয়েছে',
+ f_name:'আপনার নাম (গোপন রাখতে চাইলে “দাতা”)',f_method:'যে মাধ্যমে পাঠিয়েছেন',f_trx:'ট্রানজেকশন আইডি (TrxID)',bank:'ব্যাংক',f_send:'দানের তথ্য জানান (WhatsApp)',f_note:'বোতামে ক্লিক করলে আপনার তথ্যসহ বার্তা WhatsApp-এ খুলবে। যাচাই শেষে আপনাকে ধন্যবাদ জানানো হবে।',
+ need_amt:'দানের পরিমাণ লিখুন',any:'সাধারণ তহবিল',
+ r_t:'নিয়মিত দান',r_h:'প্রতিদিন দান করুন, আপনি ভুলে গেলেও',r_q:'আল্লাহর কাছে সর্বাধিক প্রিয় আমল তা-ই, যা নিয়মিত করা হয়, যদিও তা অল্প হয়। (সহীহ বুখারী, ৬৪৬৪)',
+ r_how:'কীভাবে কাজ করে',r_steps:'১) একটি অঙ্ক নির্বাচন করুন। ২) আমরা নির্ধারিত সময়ে আপনাকে স্মরণ করিয়ে দেব ও পেমেন্টের তথ্য পাঠাব। ৩) যেকোনো সময় বন্ধ করতে পারবেন।',
+ r_per:'প্রতিদিন কত টাকা দিতে চান?',r_go:'প্রতিদিন {a} চালু করুন',r_no:'এখন নয়',r_free:'যেকোনো সময় বাতিল করা যায়। কোনো বাধ্যবাধকতা নেই।',r_calc:'প্রতিদিন {a} দিলে মাসে হয় {m}',
+ st_done:'সম্পন্ন',st_go:'চলমান',st_plan:'পরিকল্পিত',st_open:'অনুদান গ্রহণ চলমান',upc:'আসন্ন কার্যক্রম',open:'অনুদান গ্রহণ চলমান',prev:'পূর্ববর্তী কার্যক্রমের ছবি',photos:'ছবি',view:'বিস্তারিত দেখুন',toast_sub:'ধন্যবাদ! আমরা আপনাকে আপডেট জানাব।',
+ tick:['📢 রমজানে ইফতার বিতরণ (৫ ফেব্রুয়ারি ২০২৭): প্রতি পরিবারের জন্য ১,০০০ টাকা — অনুদান গ্রহণ চলমান','কুরআন রাখার রেহেল বিতরণ (২৬ মার্চ ২০২৭): প্রতিটি রেহেল ৩০০ টাকা — আপনিও অংশীদার হোন']
+},en:{
+ org:'Noorseba Foundation',n_home:'Home',n_about:'About',n_prog:'Programmes',n_works:'Completed Works',n_funds:'Funds',n_updates:'Updates',n_plans:'Plans',n_join:'Get Involved',n_contact:'Contact',
+ donate:'Donate',learn:'Learn more',see_works:'Our work',h_tag:'Social Welfare Organization',
+ h_title:'In the Service of Humanity,<br><em>Beside the Helpless</em>',
+ h_lead:'Noorseba Foundation is a non-political, non-profit social welfare organization. With your cooperation, we stand beside the helpless, the sick and children deprived of education, and we publish the details of every programme transparently.',
+ slogan:'“Light in service, pledge to humanity”',
+ dc_h:'Make your donation',once:'One-time',monthly:'Regular giving',f_fund:'Fund',f_contact:'Mobile / Email',f_contact_ph:'Enter mobile number / email',f_amt:'Amount (BDT)',
+ dc_note:'Your details are safe — we never publish a donor’s name without consent.',
+ pil_h:'For the welfare of humanity, with a pledge to serve',a_p:'The activities of Noorseba Foundation are sustained by the monthly contributions of members at home and abroad and the donations of well-wishers. For every programme we publish the date, place, number of beneficiaries and photographs.',
+ mis_h:'Our Aims and Objectives',mis_p:'To stand beside the poor and helpless, support religious education and institutions, assist the sick with medical care, and run educational programmes for deprived children — delivering service where society needs it most.',
+ vis_h:'Our Vision',vis_p:'To build a caring society in which no one suffers for lack of food, clothing, healthcare, education or shelter, and where every person has compassion, support and security.',
+ who_h:'Who can receive our services',
+ s1:'People served',s4:'Institutions served',s2:'Programmes completed',s3:'Programmes upcoming',
+ pr_h:'Ongoing Programmes',pr_p:'Programmes planned on a fixed schedule. For those marked, you can also become a partner through your donation.',
+ w_h:'Completed Programmes — With Photos',w_p:'For every completed programme we publish the date, place, number of beneficiaries and photos. Tap a photo to enlarge.',people:'people served',
+ fu_h:'Donation Funds',fu_p:'Donate to the cause of your choice and become a partner in serving humanity. Donations given for a specific purpose are used only for that fund; zakat money is kept completely separate.',
+ u_h:'Latest Updates',p_h:'Upcoming Action Plan',p_p:'Dates and details of the programmes scheduled for the coming months are open to everyone.',
+ vd_tag:'Video',vd_h:'Video about our work',vd_p:'Watch the video',
+ j_h:'Join Us',j_p:'You may take part in the humanitarian work of Noorseba Foundation in any of the ways below.',
+ j1:'Regular Donor',j1s:'Daily / monthly',j2:'Lifetime & Donor Member',j2s:'One large contribution',j3:'Volunteer',j3s:'Serve with your time',j4:'Overseas Partner',j4s:'Support from abroad',
+ fq_tag:'FAQ',fq_h:'Frequently Asked Questions',
+ nl_h:'Subscribe for regular updates',nl_ph:'Enter your email',nl_b:'Subscribe',
+ c_h:'Get in Touch',f_about:'Noorseba Foundation — in the service of humanity, beside the helpless. A social welfare organization run with the support of members and well-wishers at home and abroad.',f_menu:'Menu',f_other:'More',rights:'All rights reserved',
+ f_nm:'Name',f_father:'Name of father',f_mobile:'Mobile number',f_email:'Email',f_addr:'Address',a_send:'Send application (WhatsApp)',a_note:'This opens WhatsApp with your details; it reaches us only when you send it. The committee will verify and contact you.',need_req:'Please enter name and mobile number',privacy:'Privacy Policy',c_addr_l:'Head Office',c_addr:'Puhori Janata Bazar, Nandail, Mymensingh, Bangladesh',rules_h:'Conditions:',
+ m_don:'Donate',d_how:'How to donate',d_note:'Please send your donation to one of the numbers or the account above, then fill in the details below. If sending from abroad, contact us on WhatsApp.',copy:'Copy',copied:'Copied',
+ f_name:'Your name (or “Donor” to stay anonymous)',f_method:'Sent via',f_trx:'Transaction ID (TrxID)',bank:'Bank',f_send:'Send details (WhatsApp)',f_note:'This opens WhatsApp with your details. We will thank you after verification.',
+ need_amt:'Please enter the amount',any:'General Fund',
+ r_t:'Regular giving',r_h:'Give every day, even when you forget',r_q:'The most beloved deed to Allah is the most regular one, even if small. (Sahih al-Bukhari 6464)',
+ r_how:'How it works',r_steps:'1) Choose an amount. 2) We remind you at the set time and send the payment details. 3) Stop at any time.',
+ r_per:'How much per day?',r_go:'Start {a} per day',r_no:'Not now',r_free:'Cancel any time. No obligation.',r_calc:'{a} per day is {m} a month',
+ st_done:'Completed',st_go:'Ongoing',st_plan:'Planned',st_open:'Donations open',upc:'Upcoming programme',open:'Donations open',prev:'Photo: previous programme',photos:'photos',view:'View details',toast_sub:'Thank you! We will keep you updated.',
+ tick:['📢 Ramadan Iftar Distribution (5 February 2027): ৳1,000 per family — donations open','Quran rehal distribution (26 March 2027): ৳300 per rehal — become a partner']
+}};
+
+var IC={
+ heart:'<path d="M12 21s-8-5.3-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.7-8 11-8 11z"/>',
+ med:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/>',
+ book:'<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/>',
+ hand:'<path d="M12 21s-8-5-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"/><path d="M9 11h6"/>',
+ img:'<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>',
+ gift:'<rect x="3" y="8" width="18" height="4"/><path d="M5 12v9h14v-9M12 8v13M12 8c-2-4-6-3-5 0 .5 1.5 3 1 5 0zM12 8c2-4 6-3 5 0-.5 1.5-3 1-5 0z"/>',
+ users:'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M16 5a3 3 0 0 1 0 6M18 14c2 1 3 3 3 6"/>',
+ star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.200 9.500l6.100-.9z"/>',
+ globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>'
+};
+function svg(k){return '<svg viewBox="0 0 24 24">'+IC[k]+'</svg>'}
+
+var PIL=[
+ {i:'hand',bn:['সেবা','শীতার্ত ও অসহায় মানুষের মাঝে কম্বল বিতরণ এবং রমজানে দরিদ্র পরিবারের মাঝে ইফতার সামগ্রী বিতরণসহ বিভিন্ন মানবিক কার্যক্রম পরিচালনা করা হয়।'],en:['Service','Humanitarian work including blanket distribution among the cold-stricken and helpless, and iftar distribution among poor families during Ramadan.']},
+ {i:'book',bn:['দ্বীনি শিক্ষা ও প্রতিষ্ঠান','মাদ্রাসার শিক্ষার্থীদের মাঝে পবিত্র কুরআন শরীফ ও কুরআন রাখার রেহেল বিতরণ এবং মসজিদে কার্পেট প্রদানের মাধ্যমে দ্বীনি শিক্ষা ও ইবাদতের পরিবেশ উন্নয়নে সহযোগিতা করা হয়।'],en:['Religious Education & Institutions','Supporting religious learning and worship by distributing the Holy Quran and Quran rehals to madrasa students and providing carpets to mosques.']},
+ {i:'med',bn:['সমাজকল্যাণ','অসুস্থ ও অসচ্ছল মানুষের চিকিৎসা সহায়তা এবং শিক্ষাবঞ্চিত শিশুদের শিক্ষা সহায়তাসহ সমাজকল্যাণমূলক উদ্যোগ গ্রহণ ও বাস্তবায়নই সংগঠনের লক্ষ্য।'],en:['Social Welfare','The organization aims to undertake welfare initiatives including medical aid for the sick and in need and educational support for deprived children.']}];
+var WHO={bn:['অসহায় ও দরিদ্র পরিবার','শীতার্ত ও বস্ত্রহীন মানুষ','মাদ্রাসার শিক্ষার্থী ও দরিদ্র ছাত্র','অসুস্থ ও চিকিৎসাবঞ্চিত মানুষ','মসজিদ ও দ্বীনি প্রতিষ্ঠান','ইফতারের প্রয়োজনে থাকা দরিদ্র পরিবার'],en:['Poor and helpless families','Cold-stricken and people in need of clothing','Madrasa students and poor students','Sick people without treatment','Mosques and religious institutions','Poor families in need of iftar']};
+
+/* চলমান / আসন্ন কার্যক্রম — img: images ফোল্ডারের ছবি; f = তহবিলের কোড, amt = নির্ধারিত অঙ্ক */
+var PROGS=[
+ {d:'2027-02-05',img:'images/blanket5.jpg',open:1,f:'ifr',amt:1000,
+  bn:['রমজানে ইফতার বিতরণ','পবিত্র রমজান মাসে দরিদ্র পরিবারের মাঝে ইফতার সামগ্রী বিতরণ করা হবে। অনুদান গ্রহণ চলমান — ১,০০০ টাকার একটি প্যাকেজের মাধ্যমে আপনিও একটি পরিবারের পাশে দাঁড়াতে পারেন।','নান্দাইল, ময়মনসিংহ এবং কিশোরগঞ্জ, ঢাকা','১০০–২০০ পরিবার','প্রতি পরিবার ১,০০০ ৳'],
+  en:['Iftar distribution in Ramadan','Iftar items will be distributed among poor families during the holy month of Ramadan. Donations are open — with a ৳1,000 package you can stand beside one family.','Nandail, Mymensingh and Kishoreganj, Dhaka','100–200 families','৳1,000 per family']},
+ {d:'2027-03-26',img:'images/rehal_new.jpg',open:1,f:'rhl',amt:300,
+  bn:['দরিদ্র শিক্ষার্থীদের মাঝে কুরআন রাখার রেহেল বিতরণ','দরিদ্র শিক্ষার্থীদের মাঝে পবিত্র কুরআন রাখার রেহেল বিতরণ করা হবে। অনুদান গ্রহণ চলমান — আপনিও এই কার্যক্রমে অংশীদার হতে পারেন।','নান্দাইল, ময়মনসিংহ','৫০–১০০ জন ছাত্র','প্রতি রেহেল ৩০০ ৳'],
+  en:['Distribution of Quran rehals among poor students','Quran rehals will be distributed among poor students. Donations are open — you too can become a partner in this programme.','Nandail, Mymensingh','50–100 students','৳300 per rehal']}
+];
+/* সম্পন্ন কাজ — imgs: প্রথমটি কভার ছবি */
+var WORKS=[
+ {d:'2026-12-19',n:1,u:{bn:'১টি প্রতিষ্ঠান',en:'1 institution'},imgs:['images/carpet_mosque.jpg'],
+  bn:['মসজিদে কার্পেট প্রদান','পুরহরি পশ্চিমপাড়া নতুন মসজিদ, পুরহরি, নান্দাইল, ময়মনসিংহ','নূরসেবা ফাউন্ডেশনের পক্ষ থেকে পুরহরি পশ্চিমপাড়া নতুন মসজিদে কার্পেট প্রদানের কার্যক্রম সফলভাবে সম্পন্ন হয়েছে। এই কার্যক্রমে ১টি প্রতিষ্ঠান সেবা পেয়েছে।'],
+  en:['Carpet provided to a mosque','Puhori Paschimpara New Mosque, Puhori, Nandail, Mymensingh','On behalf of Noorseba Foundation, carpets were successfully provided to the new mosque of Puhori Paschimpara. One institution received service under this programme.']},
+ {d:'2026-12-18',n:15,imgs:['images/rehal_jamia.jpg'],
+  bn:['শিক্ষার্থীদের মাঝে কুরআন রাখার রেহেল বিতরণ','জামিয়া মুসআব বিন উমায়ের (রাঃ) মাদ্রাসা, আচারগাঁও বীরপাড়া, নান্দাইল, ময়মনসিংহ','আলহামদুলিল্লাহ, নূরসেবা ফাউন্ডেশনের পক্ষ থেকে জামিয়া মুসআব বিন উমায়ের (রাঃ) মাদ্রাসার ১৫ জন শিক্ষার্থীর মাঝে বিনামূল্যে পবিত্র কুরআন শরীফ রাখার রেহেল বিতরণ কার্যক্রম সম্পন্ন হয়েছে। যাঁরা অর্থায়ন ও শ্রম দিয়ে সহযোগিতা করেছেন, মহান আল্লাহ তাঁদের এই প্রচেষ্টা কবুল করুন। আমিন।'],
+  en:['Distribution of Quran rehals among students','Jamia Musab bin Umair (R.A.) Madrasa, Acharganw Birpara, Nandail, Mymensingh','Alhamdulillah, on behalf of Noorseba Foundation, Quran rehals were distributed free of charge among 15 students of Jamia Musab bin Umair (R.A.) Madrasa. May Allah accept the efforts of all who supported with funds and labour. Ameen.']},
+ {d:'2026-10-23',n:20,imgs:['images/quran1.jpg','images/quran2.jpg','images/quran3.jpg'],
+  bn:['পবিত্র কুরআন শরীফ বিতরণ','নূর মদিনা হিফজুল উলুম মাদ্রাসা, পুরহরি, আচারগাঁও, নান্দাইল, ময়মনসিংহ','নূর মদিনা হিফজুল উলুম মাদ্রাসায় পবিত্র কুরআন শরীফ বিতরণ কার্যক্রম সফলভাবে সম্পন্ন হয়েছে। এই কার্যক্রমে ২০ জন সরাসরি উপকৃত হয়েছেন।'],
+  en:['Distribution of the Holy Quran','Noor Madina Hifzul Uloom Madrasa, Puhori, Acharganw, Nandail, Mymensingh','The Holy Quran distribution programme was successfully completed at Noor Madina Hifzul Uloom Madrasa, directly benefiting 20 people.']},
+ {d:'2026-11-13',n:16,imgs:['images/blanket8.jpg','images/blanket2.jpg','images/blanket4.jpg','images/blanket5.jpg','images/blanket7.jpg','images/blanket3.jpg','images/blanket6.jpg','images/blanket1.jpg'],
+  bn:['অসহায় ও দরিদ্র মানুষের মাঝে কম্বল বিতরণ','পুরহরি জনতা বাজার, নান্দাইল, ময়মনসিংহ','শীতের তীব্রতা বিবেচনায় অসহায় ও দরিদ্র মানুষের মাঝে কম্বল বিতরণ করা হয়েছে। স্বেচ্ছাসেবকগণ সরাসরি সেবাগ্রহীতাদের বাড়িতে পৌঁছে এই সহায়তা প্রদান করেছেন; ১৬ জন এই কার্যক্রমের আওতায় এসেছেন।'],
+  en:['Blanket distribution among the poor and helpless','Puhori Janata Bazar, Nandail, Mymensingh','In view of the severe cold, blankets were distributed among poor and helpless people. Our volunteers delivered the aid directly to the recipients’ homes; 16 people were covered by this programme.']}
+];
+/* তহবিল — u = নির্ধারিত অঙ্কের লেবেল, amt = আগে থেকে বসানো পরিমাণ */
+var FUNDS=[
+ {id:'hum',img:'images/g_humanitarian.jpg',bn:['মানবিক সহায়তা তহবিল','অসহায় ও দরিদ্র মানুষের চিকিৎসা সহায়তা, খাদ্যসামগ্রী বিতরণ এবং জরুরি প্রয়োজন পূরণে সহযোগিতা করুন।'],en:['Humanitarian Aid Fund','Support medical aid, food distribution and urgent needs of the poor and helpless.']},
+ {id:'dis',img:'images/g_disaster.jpg',bn:['দুর্যোগ ও জরুরি ত্রাণ তহবিল','বন্যা, ঘূর্ণিঝড়, অগ্নিকাণ্ডসহ বিভিন্ন দুর্যোগে ক্ষতিগ্রস্ত মানুষের মাঝে খাদ্য, ত্রাণ ও জরুরি সহায়তা পৌঁছে দিন।'],en:['Disaster Relief Fund','Deliver food, relief and emergency aid to people affected by floods, cyclones, fires and other disasters.']},
+ {id:'ifr',img:'images/g_iftar.jpg',bn:['রমজান ও ইফতার তহবিল','পবিত্র রমজানে অসহায় ও সুবিধাবঞ্চিত মানুষের মাঝে ইফতার, সেহরি ও খাদ্যসামগ্রী বিতরণে অংশ নিন।'],en:['Ramadan & Iftar Fund','Take part in distributing iftar, sehri and food items to the helpless and underprivileged during holy Ramadan.']},
+ {id:'rhl',img:'images/g_rehal.jpg',bn:['কুরআন ও দ্বীনি শিক্ষা তহবিল','মসজিদ, মাদ্রাসা ও দ্বীনি শিক্ষাপ্রতিষ্ঠানে পবিত্র কুরআন শরিফ, কাঠের রেহেল এবং দ্বীনি শিক্ষা উপকরণ বিতরণে সহযোগিতা করুন।'],en:['Quran & Islamic Education Fund','Help distribute the Holy Quran, wooden rehals and Islamic learning materials to mosques, madrasas and religious institutions.']},
+ {id:'msq',img:'images/g_carpet.jpg',bn:['মসজিদ ও মাদ্রাসা উন্নয়ন তহবিল','মসজিদ ও মাদ্রাসার উন্নয়ন, সংস্কার এবং কার্পেট, ফ্যান, লাইট ও প্রয়োজনীয় সরঞ্জাম বিতরণে সহযোগিতা করুন।'],en:['Mosque & Madrasa Development Fund','Support the development and renovation of mosques and madrasas, and the supply of carpets, fans, lights and essential equipment.']},
+ {id:'blk',img:'images/g_winter.jpg',bn:['শীতবস্ত্র ও কম্বল বিতরণ তহবিল','শীতার্ত ও অসহায় মানুষের মাঝে কম্বল, শীতবস্ত্র এবং প্রয়োজনীয় শীতকালীন সামগ্রী বিতরণে অংশ নিন।'],en:['Winter Clothing & Blanket Fund','Take part in distributing blankets, winter clothes and other essentials among the cold-stricken and helpless.']},
+ {id:'sj',img:'images/g_sadaqah.jpg',bn:['সদকায়ে জারিয়াহ তহবিল','নলকূপ স্থাপন, বিশুদ্ধ পানির ব্যবস্থা এবং দীর্ঘস্থায়ী জনকল্যাণমূলক প্রকল্প বাস্তবায়নে সহযোগিতা করুন।'],en:['Sadaqah Jariyah Fund','Support tube wells, safe drinking water and other lasting public-welfare projects.']},
+ {id:'zk',img:'images/g_zakat.jpg',bn:['জাকাত তহবিল','শরিয়তসম্মত নিয়মে যোগ্য জাকাতগ্রহীতাদের মাঝে জাকাতের অর্থ পৌঁছে দিতে সহযোগিতা করুন। জাকাতের অর্থ সম্পূর্ণ আলাদা রাখা হয়।'],en:['Zakat Fund','Help deliver zakat to eligible recipients in accordance with Shariah. Zakat money is kept completely separate.']},
+ {id:'reg',img:'images/g_regular.jpg',bn:['সাধারণ ও নিয়মিত অনুদান তহবিল','ফাউন্ডেশনের নিয়মিত মানবিক, সামাজিক ও জনকল্যাণমূলক কার্যক্রম পরিচালনায় এককালীন অথবা নিয়মিত অনুদান প্রদান করুন।'],en:['General & Regular Donation Fund','Give a one-time or regular donation to sustain the Foundation’s humanitarian, social and public-welfare work.']}
+];
+var UPDATES=[
+ {d:'2026-12-19',bn:['মসজিদে কার্পেট প্রদান কার্যক্রম সম্পন্ন','পুরহরি পশ্চিমপাড়া নতুন মসজিদে কার্পেট প্রদান করা হয়েছে; ১টি প্রতিষ্ঠান সেবা পেয়েছে।'],en:['Mosque carpet programme completed','Carpets were provided to Puhori Paschimpara New Mosque; one institution received service.']},
+ {d:'2026-12-18',bn:['কুরআন রাখার রেহেল বিতরণ কার্যক্রম সম্পন্ন','জামিয়া মুসআব বিন উমায়ের (রাঃ) মাদ্রাসার ১৫ জন শিক্ষার্থীর মাঝে বিনামূল্যে রেহেল বিতরণ করা হয়েছে।'],en:['Quran rehal distribution completed','Rehals were distributed free of charge among 15 students of Jamia Musab bin Umair (R.A.) Madrasa.']},
+ {d:'2026-12-08',bn:['ইফতার ও কুরআন রেহেল কার্যক্রমে অনুদান গ্রহণ চলমান','আগামী ৫ ফেব্রুয়ারি ২০২৭ ইফতার বিতরণ (প্রতি পরিবার ১,০০০ টাকা) এবং ২৬ মার্চ ২০২৭ কুরআন রেহেল বিতরণ (প্রতিটি রেহেল ৩০০ টাকা) কার্যক্রমে আপনিও অংশীদার হতে পারেন।'],en:['Donations open for iftar and Quran rehal programmes','You can become a partner in the iftar distribution (৳1,000 per family) on 5 February 2027 and the Quran rehal distribution (৳300 per rehal) on 26 March 2027.']},
+ {d:'2026-11-13',bn:['কম্বল বিতরণ কার্যক্রম সম্পন্ন','পুরহরি জনতা বাজার, নান্দাইলে ১৬ জন অসহায় ও দরিদ্র মানুষের মাঝে কম্বল বিতরণ করা হয়েছে।'],en:['Blanket distribution completed','Blankets were distributed among 16 poor and helpless people at Puhori Janata Bazar, Nandail.']},
+ {d:'2026-10-23',bn:['পবিত্র কুরআন শরীফ বিতরণ কার্যক্রম সম্পন্ন','নূর মদিনা হিফজুল উলুম মাদ্রাসায় ২০ জনের মাঝে পবিত্র কুরআন শরীফ বিতরণ করা হয়েছে।'],en:['Holy Quran distribution completed','The Holy Quran was distributed among 20 people at Noor Madina Hifzul Uloom Madrasa.']}
+];
+var PLANS=[
+ {m:{bn:'৫ ফেব্রুয়ারি ২০২৭',en:'5 February 2027'},s:'open',bn:['রমজানে ইফতার বিতরণ','নান্দাইল (ময়মনসিংহ) ও কিশোরগঞ্জ — ১০০–২০০ পরিবার; প্রতি পরিবার ১,০০০ টাকা।'],en:['Iftar distribution in Ramadan','Nandail (Mymensingh) and Kishoreganj — 100–200 families; ৳1,000 per family.']},
+ {m:{bn:'২৬ মার্চ ২০২৭',en:'26 March 2027'},s:'open',bn:['দরিদ্র শিক্ষার্থীদের মাঝে কুরআন রাখার রেহেল বিতরণ','নান্দাইল, ময়মনসিংহ — ৫০–১০০ জন ছাত্র; প্রতি রেহেল ৩০০ টাকা।'],en:['Quran rehal distribution among poor students','Nandail, Mymensingh — 50–100 students; ৳300 per rehal.']}
+];
+var JOIN=[{k:'j1',c:'#0a8a4c',i:'heart',a:'reg'},{k:'j2',c:'#3d9be9',i:'gift',a:'j2'},{k:'j3',c:'#e8b45c',i:'users',a:'j3'},{k:'j4',c:'#8a12de',i:'globe',a:'j4'}];
+var FAQ=[
+ {bn:['আমি কীভাবে অনুদান প্রদান করতে পারি?','“দান করুন” বোতামে ক্লিক করে বিকাশ, নগদ, রকেট অথবা ব্যাংক অ্যাকাউন্টে অর্থ প্রেরণ করুন এবং প্রেরণের তথ্য WhatsApp-এর মাধ্যমে আমাদের জানান।'],en:['How can I donate?','Tap “Donate”, send the money via bKash, Nagad, Rocket or the bank account, then inform us of the transfer details on WhatsApp.']},
+ {bn:['ইফতার ও রেহেল কার্যক্রমে কীভাবে অংশ নেব?','সংশ্লিষ্ট কার্যক্রমের পাশে থাকা “দান করুন” বোতামে ক্লিক করুন। ইফতার কার্যক্রমে প্রতি পরিবারের জন্য ১,০০০ টাকা এবং রেহেল কার্যক্রমে প্রতিটি রেহেলের জন্য ৩০০ টাকা নির্ধারিত।'],en:['How can I take part in the iftar and rehal programmes?','Tap the “Donate” button beside the programme. The fixed amount is ৳1,000 per family for iftar and ৳300 per rehal.']},
+ {bn:['প্রবাস থেকে কি অনুদান প্রদান করা যায়?','জি, প্রবাস থেকেও অনুদান প্রদান করা যায়। এ বিষয়ে WhatsApp-এ যোগাযোগ করলে আমরা প্রয়োজনীয় নির্দেশনা প্রদান করব।'],en:['Can I donate from abroad?','Yes. Contact us on WhatsApp and we will provide the necessary guidance.']},
+ {bn:['আমার দানের তথ্য কি গোপন থাকবে?','জি, দাতার সম্মতি ছাড়া তাঁর নাম বা যোগাযোগের তথ্য প্রকাশ করা হয় না। বিস্তারিত “গোপনীয়তা নীতি” পাতায় উল্লেখ আছে।'],en:['Will my details stay private?','Yes. We never publish a donor’s name or contact details without consent. See the Privacy Policy page for details.']},
+ {bn:['যাকাত প্রদান করা যাবে কি?','জি, যাকাত তহবিলে প্রদত্ত অর্থ কেবল যাকাতের হকদারদের জন্যই ব্যয় করা হয়।'],en:['Can I give Zakat?','Yes. Money given to the Zakat Fund is spent only on eligible recipients.']}
+];
+
+var APPS={
+ j2:{t:{bn:'সদস্য আবেদন',en:'Membership Application'},p:{bn:'আজীবন বা দাতা সদস্য হতে ইচ্ছুক হলে ফর্মটি পূরণ করুন। অনুদানের পরিমাণ ও নিয়ম কমিটি আপনাকে জানাবে।',en:'Fill in the form to become a lifetime or donor member. The committee will tell you the amount and rules.'},
+  x:[{k:{bn:'সদস্যের ধরন',en:'Member type'},o:{bn:['আজীবন সদস্য','দাতা সদস্য'],en:['Lifetime member','Donor member']}},{k:{bn:'কত টাকা দিতে ইচ্ছুক (টাকা)',en:'Amount you wish to give (BDT)'},n:1},{k:{bn:'পেশা',en:'Occupation'}}]},
+ j3:{t:{bn:'স্বেচ্ছাসেবক আবেদন',en:'Volunteer Application'},p:{bn:'নূরসেবা ফাউন্ডেশনের স্বেচ্ছাসেবক হয়ে মানবসেবায় নিজেকে নিয়োজিত করুন।',en:'Become a Noorseba Foundation volunteer and dedicate yourself to serving humanity.'},
+  rules:{bn:['সংগঠনের নীতি ও আদর্শ মেনে চলতে হবে।','সেবামূলক কাজে আন্তরিক আগ্রহ থাকতে হবে।','সেবার বিনিময়ে কোনো পারিশ্রমিক দাবি করা যাবে না।','প্রকল্পের অর্থ ও সামগ্রীর ক্ষেত্রে আমানতদারি রক্ষা করতে হবে।'],en:['Follow the organization’s principles and ideals.','Have a sincere interest in service work.','No remuneration may be claimed for service.','Remain trustworthy with project funds and materials.']},
+  x:[{k:{bn:'আগ্রহের ক্ষেত্র',en:'Area of interest'},o:{bn:['ত্রাণ ও দুর্যোগ','চিকিৎসা সহায়তা','শিক্ষা কার্যক্রম','তথ্য সংগ্রহ ও যাচাই','মিডিয়া ও ডিজাইন','আইটি ও ওয়েব'],en:['Relief & disaster','Medical aid','Education','Field survey & verification','Media & design','IT & web']}},{k:{bn:'পেশা',en:'Occupation'}}]},
+ j4:{t:{bn:'প্রবাসী সহযোগী',en:'Overseas Partner'},p:{bn:'প্রবাসে থেকেও আমাদের সেবামূলক কাজে অংশ নিন। আমরা আপনার সাথে যোগাযোগ করব।',en:'Take part in our service work even from abroad. We will get in touch with you.'},
+  x:[{k:{bn:'বর্তমান দেশ',en:'Country you live in'}},{k:{bn:'কীভাবে সহযোগিতা করতে চান',en:'How would you like to help'},o:{bn:['মাসিক হাদিয়া','এককালীন দান','সচেতনতা ও প্রচার','অন্যান্য'],en:['Monthly hadiya','One-time donation','Awareness & promotion','Other']}}]}
+};
+var CUR=null;
+function openApp(k){
+ CUR=k;var a=APPS[k],t=T[L];
+ $('aT').textContent=a.t[L];$('aP').textContent=a.p[L];
+ $('aRules').innerHTML=a.rules?'<div class="rules"><b>'+t.rules_h+'</b><ul>'+a.rules[L].map(function(r){return '<li>'+r+'</li>'}).join('')+'</ul></div>':'';
+ $('aX').innerHTML=a.x.map(function(f,i){var inner=f.o?'<select id="ax'+i+'">'+f.o[L].map(function(o){return '<option>'+o+'</option>'}).join('')+'</select>':'<input id="ax'+i+'"'+(f.n?' type="number" min="1" inputmode="numeric"':'')+'>';return '<label>'+f.k[L]+'</label>'+inner}).join('');
+ op('mdA');
+}
+function sendApp(){
+ var a=APPS[CUR],b=L==='bn',n=$('anm').value.trim(),mo=$('amo').value.trim();
+ if(!n||!mo){toast(T[L].need_req);return}
+ var m=(b?'আসসালামু আলাইকুম। আমি আবেদন করতে চাই: ':'Assalamu alaikum. I would like to apply: ')+a.t[L]+'\n'+(b?'নাম: ':'Name: ')+n+'\n'+(b?'পিতার নাম: ':'Name of father: ')+($('afa').value||'-')+'\n'+(b?'মোবাইল: ':'Mobile: ')+mo+'\n'+(b?'ইমেইল: ':'Email: ')+($('aem').value||'-')+'\n'+(b?'ঠিকানা: ':'Address: ')+($('aad').value||'-');
+ a.x.forEach(function(f,i){m+='\n'+f.k[L]+': '+($('ax'+i).value||'-')});
+ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank');
+}
+var L='bn',MODE='once',RAMT=100;
+function $(i){return document.getElementById(i)}
+function fmt(n){return n.toLocaleString(L==='bn'?'bn-BD':'en-US')}
+function dfmt(s){return new Date(s+'T00:00:00').toLocaleDateString(L==='bn'?'bn-BD':'en-GB',{day:'numeric',month:'short',year:'numeric'})}
+function toast(m){var t=$('toast');t.textContent=m;t.className='s';setTimeout(function(){t.className=''},2000)}
+function drw(o){$('dr').classList.toggle('open',!!o)}
+function op(i){$(i).classList.add('open');document.body.style.overflow='hidden'}
+function cl(i){$(i).classList.remove('open');document.body.style.overflow=''}
+function sc(id,d){var e=$(id);e.scrollBy({left:d*(e.clientWidth*.8),behavior:'smooth'})}
+function ph(src){return '<div class="ph">'+svg('img')+'<img src="'+src+'" alt="" loading="lazy" onerror="this.remove()">'}
+
+function fundOpts(){var t=T[L];return '<option value="">'+t.any+'</option>'+FUNDS.map(function(f){return '<option value="'+f.id+'">'+f[L][0]+'</option>'}).join('')}
+
+function render(){
+ var t=T[L];
+ document.querySelectorAll('[data-t]').forEach(function(e){var v=t[e.getAttribute('data-t')];if(v==null)return;if(e.hasAttribute('data-html'))e.innerHTML=v;else e.textContent=v});
+ document.querySelectorAll('[data-ph]').forEach(function(e){e.placeholder=t[e.getAttribute('data-ph')]||''});
+ $('tick').innerHTML=t.tick.map(function(x){return '<span>'+x+'</span>'}).join('')+t.tick.map(function(x){return '<span>'+x+'</span>'}).join('');
+ var hs=$('hf').value,ms=$('mf').value;$('hf').innerHTML=fundOpts();$('mf').innerHTML=fundOpts();$('hf').value=hs;$('mf').value=ms;
+ $('pil').innerHTML=PIL.map(function(p){return '<div class="pl rv"><div class="ico">'+svg(p.i)+'</div><div><h3>'+p[L][0]+'</h3><p>'+p[L][1]+'</p></div></div>'}).join('');
+ $('who').innerHTML=WHO[L].map(function(x){return '<span class="chip">'+x+'</span>'}).join('');
+ $('stg').innerHTML=STATS.map(function(s){return '<div class="st"><b data-count="'+s.n+'">0</b><span>'+t[s.k]+'</span></div>'}).join('');
+ $('trkp').innerHTML=PROGS.map(function(p){var d=p[L];return '<div class="slide"><div class="pc">'+ph(p.img)+'<span class="dt">'+dfmt(p.d)+'</span><span class="cnt">'+t.prev+'</span></div><div class="pb"><span class="k">'+(p.open?'🤝 '+t.open:'🗓️ '+t.upc)+'</span><h3>'+d[0]+'</h3><p>'+d[1]+'</p><div class="mt"><span>📍 '+d[2]+'</span><span>👥 '+d[3]+'</span>'+(d[4]?'<span>💰 <b>'+d[4]+'</b></span>':'')+'</div>'+(p.f?'<button class="btn bg" onclick="openDon(\''+p.f+'\','+p.amt+')">'+t.donate+'</button>':'')+'</div></div></div>'}).join('');
+ $('wk').innerHTML=WORKS.map(function(w,i){var d=w[L];return '<div class="pc wk rv" onclick="openW('+i+')">'+ph(w.imgs[0])+'<span class="dt">'+dfmt(w.d)+'</span><span class="cnt">📷 '+fmt(w.imgs.length)+' '+t.photos+'</span></div><div class="pb"><h3>'+d[0]+'</h3><p class="clamp">'+d[2]+'</p><div class="mt"><span>📍 '+d[1]+'</span><span>'+(w.u?'<b>'+w.u[L]+'</b>':'<b>'+fmt(w.n)+'</b> '+t.people)+'</span></div></div></div>'}).join('');
+ $('trkf').innerHTML=FUNDS.map(function(f){return '<div class="slide"><div class="pc fund">'+ph(f.img)+'</div><div class="pb"><h3>'+f[L][0]+'</h3><p>'+f[L][1]+'</p>'+(f.u?'<div class="mt"><span><b>'+f.u[L]+'</b></span></div>':'')+'<button class="btn bg" onclick="'+"openDon('"+f.id+"')"+'">'+t.donate+'</button></div></div></div>'}).join('');
+ $('up').innerHTML=UPDATES.map(function(u){var d=new Date(u.d+'T00:00:00'),lc=L==='bn'?'bn-BD':'en-GB';return '<div class="up"><time><b>'+d.toLocaleDateString(lc,{day:'numeric'})+'</b>'+d.toLocaleDateString(lc,{month:'short'})+'</time><div><h3>'+u[L][0]+'</h3><p>'+u[L][1]+'</p></div></div>'}).join('');
+ $('pl').innerHTML=PLANS.map(function(p){return '<div class="ti"><div class="mo">'+p.m[L]+'</div><h3>'+p[L][0]+'</h3><p>'+p[L][1]+'</p><span class="sts">'+t['st_'+p.s]+'</span></div>'}).join('');
+ $('jg').innerHTML=JOIN.map(function(j){return '<div class="jt rv" style="border-color:'+j.c+'"><a href="#" onclick="return joinGo(\''+j.a+'\',\''+j.k+'\')" style="background:'+j.c+'">'+svg(j.i)+t[j.k]+'<small>'+t[j.k+'s']+'</small></a></div>'}).join('');
+ $('fq').innerHTML='<span id="faq"></span>'+FAQ.map(function(q){return '<details><summary>'+q[L][0]+'</summary><p>'+q[L][1]+'</p></details>'}).join('');
+ $('pays').innerHTML=PAY.map(function(p,i){return '<div class="pm"><div><small>'+p.l[L]+'</small><b>'+p.v+'</b></div>'+(p.cp?'<button class="cp" onclick="cp('+i+')">'+t.copy+'</button>':'')+'</div>'}).join('');
+ buildReg();
+ document.querySelectorAll('[data-count]').forEach(function(e){e.textContent=fmt(+e.dataset.count)});
+ document.documentElement.lang=L;document.body.className=L;
+ $('lbn').className=L==='bn'?'on':'';$('len').className=L==='en'?'on':'';
+ document.title=L==='bn'?'নূরসেবা ফাউন্ডেশন | Noorseba Foundation':'Noorseba Foundation | নূরসেবা ফাউন্ডেশন';
+ observe();runCount();
+}
+function setLang(l){L=l;try{localStorage.setItem('nf_lang',l)}catch(e){}render()}
+
+/* donation */
+function setMode(m){MODE=m;$('tb1').className=m==='once'?'on':'';$('tb2').className=m==='reg'?'on':''}
+function hAmt(n){$('ha').value=n}
+function mAmt(n){$('ma').value=n}
+function fromHero(){
+ if(MODE==='reg'){openReg();return}
+ var a=$('ha').value;$('mf').value=$('hf').value;if(a)$('ma').value=a;$('mc').value=$('hc').value;op('mdD');
+}
+function openDon(id,amt){if(id)$('mf').value=id;if(amt)$('ma').value=amt;op('mdD')}
+function cp(i){var v=PAY[i].cp||PAY[i].v;try{navigator.clipboard.writeText(v);toast(T[L].copied)}catch(e){toast(v)}}
+function fundName(){var v=$('mf').value;if(!v)return T[L].any;for(var i=0;i<FUNDS.length;i++)if(FUNDS[i].id===v)return FUNDS[i][L][0];return v}
+function sendDon(){
+ var a=$('ma').value;if(!a){toast(T[L].need_amt);$('ma').focus();return}
+ var b=L==='bn';
+ var m=(b?'আসসালামু আলাইকুম। আমি নূরসেবা ফাউন্ডেশনে দান করেছি।':'Assalamu alaikum. I have donated to Noorseba Foundation.')+'\n'+(b?'নাম: ':'Name: ')+($('mn').value||'-')+'\n'+(b?'যোগাযোগ: ':'Contact: ')+($('mc').value||'-')+'\n'+(b?'তহবিল: ':'Fund: ')+fundName()+'\n'+(b?'পরিমাণ: ৳':'Amount: BDT ')+a+'\n'+(b?'মাধ্যম: ':'Method: ')+$('mm').value+'\nTrxID: '+($('mt').value||'-');
+ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank');
+}
+/* regular */
+function buildReg(){
+ var vals=[100,50,20,10,5];
+ $('ram').innerHTML=vals.map(function(x){return '<button class="'+(x===RAMT?'on':'')+'" onclick="setReg('+x+')">৳'+fmt(x)+'</button>'}).join('');
+ calcReg();
+}
+function setReg(x){RAMT=x;buildReg()}
+function calcReg(){var t=T[L];$('rcalc').textContent=t.r_calc.replace('{a}','৳'+fmt(RAMT)).replace('{m}','৳'+fmt(RAMT*30));$('rgo').textContent=t.r_go.replace('{a}','৳'+fmt(RAMT))}
+function openReg(){op('mdR')}
+function sendReg(){
+ var b=L==='bn';
+ var m=(b?'আসসালামু আলাইকুম। আমি নূরসেবা ফাউন্ডেশনে নিয়মিত দান করতে চাই।':'Assalamu alaikum. I would like to give regularly to Noorseba Foundation.')+'\n'+(b?'নাম: ':'Name: ')+($('rn').value||'-')+'\n'+(b?'যোগাযোগ: ':'Contact: ')+($('rc').value||'-')+'\n'+(b?'প্রতিদিন: ৳':'Per day: BDT ')+RAMT+' ('+(b?'মাসে ৳':'monthly BDT ')+RAMT*30+')';
+ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank');
+}
+function joinGo(a,k){
+ if(a==='reg'){openReg();return false}
+ if(APPS[a]){openApp(a);return false}
+ var m=(L==='bn'?'আসসালামু আলাইকুম। আমি যুক্ত হতে চাই: ':'Assalamu alaikum. I would like to join as: ')+T[L][k];
+ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank');return false;
+}
+function sub(){var e=$('ne').value.trim();if(!e)return;
+ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent((L==='bn'?'আপডেট পেতে চাই। ইমেইল: ':'Please send me updates. Email: ')+e),'_blank');toast(T[L].toast_sub);$('ne').value=''}
+var GW=null;
+function openW(i){
+ var w=WORKS[i],t=T[L],d=w[L];GW=w;
+ $('lbc').innerHTML='<div class="mh"><h3>'+d[0]+'</h3><button onclick="cl(\'mdL\')">×</button></div><div class="gal"><img id="gm" src="'+w.imgs[0]+'" alt=""><button class="gn l" onclick="gnav(-1)" aria-label="prev">‹</button><button class="gn r" onclick="gnav(1)" aria-label="next">›</button></div><div class="gth" id="gth">'+w.imgs.map(function(u,k){return '<img src="'+u+'" alt="" class="'+(k?'':'on')+'" onclick="gset('+k+')">'}).join('')+'</div><div class="pb"><p>'+d[2]+'</p><div class="mt"><span>📅 '+dfmt(w.d)+'</span><span>📍 '+d[1]+'</span><span>'+(w.u?'<b>'+w.u[L]+'</b>':'<b>'+fmt(w.n)+'</b> '+t.people)+'</span></div></div>';
+ op('mdL');
+}
+function gset(k){var th=document.querySelectorAll('#gth img');$('gm').src=GW.imgs[k];th.forEach(function(e,j){e.className=j===k?'on':''});if(th[k])th[k].scrollIntoView({inline:'center',block:'nearest'})}
+function gnav(d){var th=document.querySelectorAll('#gth img'),c=0;th.forEach(function(e,j){if(e.className==='on')c=j});gset((c+d+GW.imgs.length)%GW.imgs.length)}
+
+/* effects */
+var io;
+function observe(){
+ if(!('IntersectionObserver' in window)){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});return}
+ if(!io)io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+ document.querySelectorAll('.rv:not(.in)').forEach(function(e){io.observe(e)});
+}
+var counted=false;
+function runCount(){
+ var el=$('impact');if(!el)return;
+ function go(){document.querySelectorAll('[data-count]').forEach(function(e){var end=+e.dataset.count,s=null;function step(ts){if(!s)s=ts;var p=Math.min((ts-s)/1500,1);e.textContent=fmt(Math.round(end*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)})}
+ if(!('IntersectionObserver' in window)){go();return}
+ var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){go();o.disconnect()}},{threshold:.3});o.observe(el);
+}
+window.addEventListener('scroll',function(){
+ var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;$('pg').style.width=p+'%';
+ $('top').className=h.scrollTop>600?'s':'';
+},{passive:true});
+$('yr').textContent=new Date().getFullYear();
+if(VIDEO_URL){$('vid').href=VIDEO_URL}else{var vs=$('vid').closest('section');if(vs)vs.style.display='none'}
+try{if(localStorage.getItem('nf_lang')==='en')L='en'}catch(e){}
+render();
+</script>
+</body>
+</html>
