@@ -1,5 +1,8 @@
 const API = "https://api.github.com";
 const encoder = new TextEncoder();
+const TARGET_BRANCH = "admin-panel-preview";
+const REPO_OWNER = "noorsebafoundation";
+const REPO_NAME = "noorsebafoundation";
 
 function json(data, status = 200, headers = {}) {
   return new Response(JSON.stringify(data), {
@@ -88,11 +91,15 @@ async function github(env, path, init = {}) {
   if (!response.ok) throw new Error(body.message || "GitHub API request failed (" + response.status + ")");
   return body;
 }
+function isProtectedPath(path) {
+  const p = String(path || "").replace(/^\\/+/, "");
+  return p === "admin" || p.startsWith("admin/") || p === "worker" || p.startsWith("worker/") || p === ".github" || p.startsWith(".github/") || p === "ADMIN-SETUP.md";
+}
 function repoPath(env, path) {
   if (typeof path !== "string" || !path || path.startsWith("/") || path.includes("..") || path.includes("\\") || path.length > 500) {
     throw new Error("Invalid file path");
   }
-  return "/repos/" + env.GITHUB_OWNER + "/" + env.GITHUB_REPO + "/contents/" + path.split("/").map(encodeURIComponent).join("/");
+  return "/repos/" + REPO_OWNER + "/" + REPO_NAME + "/contents/" + path.split("/").map(encodeURIComponent).join("/");
 }
 async function handle(request, env) {
   const url = new URL(request.url);
@@ -120,36 +127,39 @@ async function handle(request, env) {
   try {
     if (url.pathname === "/api/me" && request.method === "GET") return json({ ok: true, username: env.ADMIN_USERNAME }, 200, cors(request, env));
     if (url.pathname === "/api/files" && request.method === "GET") {
-      const tree = await github(env, "/repos/" + env.GITHUB_OWNER + "/" + env.GITHUB_REPO + "/git/trees/" + encodeURIComponent(env.GITHUB_BRANCH || "main") + "?recursive=1");
+      const tree = await github(env, "/repos/" + REPO_OWNER + "/" + REPO_NAME + "/git/trees/" + encodeURIComponent(TARGET_BRANCH) + "?recursive=1");
       const files = (tree.tree || []).filter(x => x.type === "blob").map(x => ({ path: x.path, size: x.size || 0 }));
       return json({ files }, 200, cors(request, env));
     }
     if (url.pathname === "/api/file" && request.method === "GET") {
       const path = url.searchParams.get("path") || "";
-      const data = await github(env, repoPath(env, path) + "?ref=" + encodeURIComponent(env.GITHUB_BRANCH || "main"));
+      const data = await github(env, repoPath(env, path) + "?ref=" + encodeURIComponent(TARGET_BRANCH));
       const bytes = fromB64(data.content || "");
       const text = new TextDecoder("utf-8", { fatal: false }).decode(bytes);
       return json({ path, content: text, sha: data.sha, size: data.size }, 200, cors(request, env));
     }
     if (url.pathname === "/api/file" && request.method === "PUT") {
       const body = await request.json();
+      if (isProtectedPath(body.path)) return json({ error: "নিরাপত্তার কারণে অ্যাডমিন/সার্ভার কনফিগারেশন ফাইল এখান থেকে পরিবর্তন করা যাবে না।" }, 403, cors(request, env));
       if (typeof body.path !== "string" || typeof body.content !== "string" || body.content.length > 900000) return json({ error: "ফাইলের তথ্য সঠিক নয় বা ফাইলটি অনেক বড়।" }, 400, cors(request, env));
-      const old = await github(env, repoPath(env, body.path) + "?ref=" + encodeURIComponent(env.GITHUB_BRANCH || "main")).catch(() => null);
+      const old = await github(env, repoPath(env, body.path) + "?ref=" + encodeURIComponent(TARGET_BRANCH)).catch(() => null);
       const content = b64(encoder.encode(body.content));
-      const saved = await github(env, repoPath(env, body.path), { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ message: "Admin: update " + body.path, content, sha: old && old.sha, branch: env.GITHUB_BRANCH || "main" }) });
+      const saved = await github(env, repoPath(env, body.path), { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ message: "Admin: update " + body.path, content, sha: old && old.sha, branch: TARGET_BRANCH }) });
       return json({ ok: true, commit: saved.commit && saved.commit.sha }, 200, cors(request, env));
     }
     if (url.pathname === "/api/upload" && request.method === "POST") {
       const body = await request.json();
+      if (isProtectedPath(body.path)) return json({ error: "নিরাপত্তার কারণে এই স্থানে ফাইল আপলোড করা যাবে না।" }, 403, cors(request, env));
       if (typeof body.path !== "string" || typeof body.base64 !== "string" || body.base64.length > 6_000_000) return json({ error: "ফাইলটি ৪.৫ MB-এর বেশি হতে পারবে না।" }, 400, cors(request, env));
-      const old = await github(env, repoPath(env, body.path) + "?ref=" + encodeURIComponent(env.GITHUB_BRANCH || "main")).catch(() => null);
-      const saved = await github(env, repoPath(env, body.path), { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ message: "Admin: upload " + body.path, content: body.base64, sha: old && old.sha, branch: env.GITHUB_BRANCH || "main" }) });
+      const old = await github(env, repoPath(env, body.path) + "?ref=" + encodeURIComponent(TARGET_BRANCH)).catch(() => null);
+      const saved = await github(env, repoPath(env, body.path), { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ message: "Admin: upload " + body.path, content: body.base64, sha: old && old.sha, branch: TARGET_BRANCH }) });
       return json({ ok: true, commit: saved.commit && saved.commit.sha }, 200, cors(request, env));
     }
     if (url.pathname === "/api/file" && request.method === "DELETE") {
       const path = url.searchParams.get("path") || "";
-      const old = await github(env, repoPath(env, path) + "?ref=" + encodeURIComponent(env.GITHUB_BRANCH || "main"));
-      await github(env, repoPath(env, path), { method: "DELETE", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ message: "Admin: delete " + path, sha: old.sha, branch: env.GITHUB_BRANCH || "main" }) });
+      if (isProtectedPath(path)) return json({ error: "নিরাপত্তার কারণে অ্যাডমিন/সার্ভার কনফিগারেশন ফাইল মুছতে পারবেন না।" }, 403, cors(request, env));
+      const old = await github(env, repoPath(env, path) + "?ref=" + encodeURIComponent(TARGET_BRANCH));
+      await github(env, repoPath(env, path), { method: "DELETE", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ message: "Admin: delete " + path, sha: old.sha, branch: TARGET_BRANCH }) });
       return json({ ok: true }, 200, cors(request, env));
     }
     return json({ error: "Not found" }, 404, cors(request, env));
