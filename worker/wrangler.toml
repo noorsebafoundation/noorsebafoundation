@@ -1,0 +1,13 @@
+name = "noorseba-admin-api"
+main = "src/index.js"
+compatibility_date = "2026-12-30"
+
+[vars]
+GITHUB_OWNER = "noorsebafoundation"
+GITHUB_REPO = "noorsebafoundation"
+GITHUB_BRANCH = "admin-panel-preview"
+ALLOWED_ORIGINS = "https://www.noorsebafoundation.org,https://noorsebafoundation.org,https://noorsebafoundation.github.io"
+
+[[kv_namespaces]]
+binding = "RATE_LIMIT"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
