@@ -109,11 +109,11 @@ async function handle(request, env) {
     const expiry = String(Date.now() + 8 * 60 * 60 * 1000);
     const nonce = b64(crypto.getRandomValues(new Uint8Array(24))).replace(/=/g, "");
     const signature = await hmac(env.SESSION_SECRET, env.ADMIN_USERNAME + "|" + expiry + "|" + nonce);
-    const cookie = "nf_admin=" + encodeURIComponent(expiry + "." + nonce + "." + signature) + "; HttpOnly; Secure; SameSite=Strict; Path=/api; Max-Age=28800";
+    const cookie = "nf_admin=" + encodeURIComponent(expiry + "." + nonce + "." + signature) + "; HttpOnly; Secure; SameSite=None; Path=/api; Max-Age=28800";
     return json({ ok: true, username: env.ADMIN_USERNAME }, 200, { ...cors(request, env), "Set-Cookie": cookie });
   }
   if (url.pathname === "/api/logout" && request.method === "POST") {
-    return json({ ok: true }, 200, { ...cors(request, env), "Set-Cookie": "nf_admin=; HttpOnly; Secure; SameSite=Strict; Path=/api; Max-Age=0" });
+    return json({ ok: true }, 200, { ...cors(request, env), "Set-Cookie": "nf_admin=; HttpOnly; Secure; SameSite=None; Path=/api; Max-Age=0" });
   }
   if (!(await authenticated(request, env))) return json({ error: "সেশন শেষ হয়েছে। আবার লগইন করুন।" }, 401, cors(request, env));
 
