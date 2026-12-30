@@ -1,0 +1,27 @@
+name: Admin panel checks
+
+on:
+  push:
+    branches:
+      - admin-panel-preview
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate Worker JavaScript syntax
+        run: node --check worker/src/index.js
+      - name: Check admin page exists
+        run: test -s admin/index.html
