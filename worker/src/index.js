@@ -1,6 +1,6 @@
 const API = "https://api.github.com";
 const encoder = new TextEncoder();
-const TARGET_BRANCH = "admin-panel-preview";
+const TARGET_BRANCH = "main";
 const REPO_OWNER = "noorsebafoundation";
 const REPO_NAME = "noorsebafoundation";
 
