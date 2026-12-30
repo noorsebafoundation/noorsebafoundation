@@ -32,11 +32,11 @@ async function hmac(secret, value) {
   return b64(new Uint8Array(await crypto.subtle.sign("HMAC", key, encoder.encode(value))));
 }
 async function verifyPassword(password, stored) {
-  // Stored format: base64(salt):base64(PBKDF2-SHA256 hash); 310,000 iterations.
+  // Stored format: base64(salt):base64(PBKDF2-SHA256 hash); 100,000 iterations.
   const [salt64, hash64] = (stored || "").split(":");
   if (!salt64 || !hash64) return false;
   const material = await crypto.subtle.importKey("raw", encoder.encode(password), "PBKDF2", false, ["deriveBits"]);
-  const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: fromB64(salt64), iterations: 310000 }, material, 256);
+  const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: fromB64(salt64), iterations: 100000 }, material, 256);
   return safeEqual(b64(new Uint8Array(bits)), hash64);
 }
 function cookieValue(request, name) {
