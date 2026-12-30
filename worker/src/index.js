@@ -92,7 +92,7 @@ async function github(env, path, init = {}) {
   return body;
 }
 function isProtectedPath(path) {
-  const p = String(path || "").replace(/^\\/+/, "");
+  const p = String(path || "").replace(/^\/+/, "");
   return p === "admin" || p.startsWith("admin/") || p === "worker" || p.startsWith("worker/") || p === ".github" || p.startsWith(".github/") || p === "ADMIN-SETUP.md";
 }
 function repoPath(env, path) {
